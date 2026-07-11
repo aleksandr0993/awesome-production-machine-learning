@@ -1,0 +1,30 @@
+flowchart LR
+    subgraph Triggers["Triggers (confirmed)"]
+        Cron["schedule: 0 0 1 * *"]
+        Manual["workflow_dispatch"]
+    end
+
+    subgraph Pipeline["Docs to PDF pipeline"]
+        Checkout["checkout@v3"]
+        Convert["markdown-to-pdf@v1"]
+        Artifact["upload-artifact@v3"]
+        AutoRelease["action-automatic-releases@latest"]
+    end
+
+    subgraph Output["Outputs"]
+        PDF["pdfs/README.pdf"]
+        GHRelease["GitHub Release"]
+    end
+
+    subgraph Missing["Missing pipelines (gap)"]
+        PRLint["PR: awesome-lint"]
+        PRLinks["PR: link checker"]
+        SecretScan["PR: gitleaks"]
+    end
+
+    Cron --> Checkout
+    Manual --> Checkout
+    Checkout --> Convert --> Artifact --> AutoRelease --> GHRelease
+    Convert --> PDF
+
+    style Missing fill:#fff9c4,stroke:#f9a825

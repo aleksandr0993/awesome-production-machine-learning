@@ -1,0 +1,195 @@
+
+  README.md:40:1
+  ⚠   72:137  Text "python" should be written as "Python" (if referring to the technology)                                                           remark-lint:awesome-spell-check
+  ⚠   81:164  Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠   86:130  Text "keras" should be written as "Keras" (if referring to the technology)                                                             remark-lint:awesome-spell-check
+  ⚠   88:128  Text "python" should be written as "Python" (if referring to the technology)                                                           remark-lint:awesome-spell-check
+  ⚠   89:128  Text "Pytorch" should be written as "PyTorch" (if referring to the technology)                                                         remark-lint:awesome-spell-check
+  ⚠  100:4    Text "tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  101:134  Text "pandas" should be written as "Pandas" (if referring to the technology)                                                           remark-lint:awesome-spell-check
+  ⚠  123:4    Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  132:137  Text "git" should be written as "Git" (if referring to the technology)                                                                 remark-lint:awesome-spell-check
+  ⚠  134:113  Text "git" should be written as "Git" (if referring to the technology)                                                                 remark-lint:awesome-spell-check
+  ⚠  144:127  Text "kubernetes" should be written as "Kubernetes" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  155:143  Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  155:143  Text "Pytorch" should be written as "PyTorch" (if referring to the technology)                                                         remark-lint:awesome-spell-check
+  ⚠  159:116  Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  169:4    Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  180:136  Text "pandas" should be written as "Pandas" (if referring to the technology)                                                           remark-lint:awesome-spell-check
+  ⚠  203:142  Text "Scikit-Learn" should be written as "scikit-learn" (if referring to the technology)                                               remark-lint:awesome-spell-check
+  ⚠  205:75   Text "pandas" should be written as "Pandas" (if referring to the technology)                                                           remark-lint:awesome-spell-check
+  ⚠  210:136  Text "kubernetes" should be written as "Kubernetes" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  214:4    Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  214:139  Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  244:128  Text "Scikit-Learn" should be written as "scikit-learn" (if referring to the technology)                                               remark-lint:awesome-spell-check
+  ⚠  246:132  Text "tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  251:152  Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  279:114  Text "python" should be written as "Python" (if referring to the technology)                                                           remark-lint:awesome-spell-check
+  ⚠  287:135  Text "fastAPI" should be written as "FastAPI" (if referring to the technology)                                                         remark-lint:awesome-spell-check
+  ⚠  287:135  Text "jupyter" should be written as "Jupyter" (if referring to the technology)                                                         remark-lint:awesome-spell-check
+  ⚠  354:117  Text "Postgres" should be written as "PostgreSQL" (if referring to the technology)                                                     remark-lint:awesome-spell-check
+  ⚠  431:173  Text "pytorch" should be written as "PyTorch" (if referring to the technology)                                                         remark-lint:awesome-spell-check
+  ⚠  431:173  Text "keras" should be written as "Keras" (if referring to the technology)                                                             remark-lint:awesome-spell-check
+  ⚠  459:4    Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  467:142  Text "pandas" should be written as "Pandas" (if referring to the technology)                                                           remark-lint:awesome-spell-check
+  ⚠  478:143  Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  545:132  Text "Pytorch" should be written as "PyTorch" (if referring to the technology)                                                         remark-lint:awesome-spell-check
+  ⚠  549:4    Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  549:244  Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  550:4    Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  551:145  Text "Huggingface" should be written as "Hugging Face" (if referring to the technology)                                                remark-lint:awesome-spell-check
+  ⚠  583:139  Text "Tensorflow" should be written as "TensorFlow" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  603:4    Text "matplotlib" should be written as "Matplotlib" (if referring to the technology)                                                   remark-lint:awesome-spell-check
+  ⚠  612:4    Text "seaborn" should be written as "Seaborn" (if referring to the technology)                                                         remark-lint:awesome-spell-check
+  ✖    1:1    The repository should have "awesome" as a GitHub topic                                                                                 remark-lint:awesome-github
+  ✖    1:1    The repository should have "awesome-list" as a GitHub topic                                                                            remark-lint:awesome-github
+  ✖   15:3    Unexpected unaligned cell, expected aligned pipes, add 80 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   15:5    Unexpected unaligned cell, expected aligned pipes, add 100 spaces                                                                      remark-lint:table-pipe-alignment
+  ✖   15:7    Unexpected unaligned cell, expected aligned pipes, add 71 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   16:2    Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space                                                       remark-lint:table-cell-padding
+  ✖   16:3    Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 79 (aligned) spaces, add between 79 and 1 space  remark-lint:table-cell-padding
+  ✖   16:3    Unexpected unaligned cell, expected aligned pipes, add 80 spaces (or add - to pad alignment row cells)                                 remark-lint:table-pipe-alignment
+  ✖   16:4    Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space                                                       remark-lint:table-cell-padding
+  ✖   16:5    Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 99 (aligned) spaces, add between 99 and 1 space  remark-lint:table-cell-padding
+  ✖   16:5    Unexpected unaligned cell, expected aligned pipes, add 100 spaces (or add - to pad alignment row cells)                                remark-lint:table-pipe-alignment
+  ✖   16:6    Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space                                                       remark-lint:table-cell-padding
+  ✖   16:7    Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 70 (aligned) spaces, add between 70 and 1 space  remark-lint:table-cell-padding
+  ✖   16:7    Unexpected unaligned cell, expected aligned pipes, add 71 spaces (or add - to pad alignment row cells)                                 remark-lint:table-pipe-alignment
+  ✖   17:84   Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space                                                       remark-lint:table-cell-padding
+  ✖   17:135  Unexpected unaligned cell, expected aligned pipes, add 50 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   17:193  Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 15 (aligned) spaces, add between 15 and 1 space  remark-lint:table-cell-padding
+  ✖   17:193  Unexpected unaligned cell, expected aligned pipes, add 15 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   18:67   Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 16 (aligned) spaces, add between 16 and 1 space  remark-lint:table-cell-padding
+  ✖   18:67   Unexpected unaligned cell, expected aligned pipes, add 16 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   18:68   Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space                                                       remark-lint:table-cell-padding
+  ✖   18:130  Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 38 (aligned) spaces, add between 38 and 1 space  remark-lint:table-cell-padding
+  ✖   18:130  Unexpected unaligned cell, expected aligned pipes, add 39 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   18:131  Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space                                                       remark-lint:table-cell-padding
+  ✖   18:151  Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 51 (aligned) spaces, add between 51 and 1 space  remark-lint:table-cell-padding
+  ✖   18:151  Unexpected unaligned cell, expected aligned pipes, add 52 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   19:38   Unexpected unaligned cell, expected aligned pipes, add 45 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   19:104  Unexpected unaligned cell, expected aligned pipes, add 36 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   19:153  Unexpected unaligned cell, expected aligned pipes, add 24 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   20:66   Unexpected unaligned cell, expected aligned pipes, add 17 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   20:115  Unexpected unaligned cell, expected aligned pipes, add 53 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   20:167  Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 21 (aligned) spaces, add between 21 and 1 space  remark-lint:table-cell-padding
+  ✖   20:167  Unexpected unaligned cell, expected aligned pipes, add 21 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   21:56   Unexpected unaligned cell, expected aligned pipes, add 27 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   21:133  Unexpected unaligned cell, expected aligned pipes, add 25 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   21:170  Unexpected unaligned cell, expected aligned pipes, add 36 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   22:55   Unexpected unaligned cell, expected aligned pipes, add 28 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   22:116  Unexpected unaligned cell, expected aligned pipes, add 41 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   22:169  Unexpected unaligned cell, expected aligned pipes, add 20 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   23:38   Unexpected unaligned cell, expected aligned pipes, add 45 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   23:205  Unexpected unaligned cell, expected aligned pipes, add 8 spaces                                                                        remark-lint:table-pipe-alignment
+  ✖   24:78   Unexpected unaligned cell, expected aligned pipes, add 5 spaces                                                                        remark-lint:table-pipe-alignment
+  ✖   24:149  Unexpected unaligned cell, expected aligned pipes, add 31 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   25:72   Unexpected unaligned cell, expected aligned pipes, add 11 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   25:171  Unexpected unaligned cell, expected aligned pipes, add 3 spaces                                                                        remark-lint:table-pipe-alignment
+  ✖   25:220  Unexpected unaligned cell, expected aligned pipes, add 24 spaces                                                                       remark-lint:table-pipe-alignment
+  ✖   40:1    Unexpected character ? at end of heading, remove it                                                                                    remark-lint:no-heading-punctuation
+  ✖   62:1    Unexpected duplicate toplevel heading, exected a single heading with rank 1                                                            remark-lint:no-multiple-toplevel-headings
+  ✖   62:1    List can only have one heading                                                                                                         remark-lint:awesome-heading
+  ✖   70:46   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖   72:3    Duplicate link: https://github.com/tensorflow/cleverhans                                                                               remark-lint:double-link
+  ✖   76:47   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖   86:53   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖   89:52   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖   92:48   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  101:55   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  157:3    Duplicate link: https://github.com/logicalclocks/hopsworks                                                                             remark-lint:double-link
+  ✖  160:42   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  164:34   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  196:48   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  204:3    Duplicate link: https://github.com/openvinotoolkit/openvino                                                                            remark-lint:double-link
+  ✖  211:46   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  220:47   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  225:83   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  226:57   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  227:73   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  228:3    Duplicate link: https://github.com/tensorflow/cleverhans                                                                               remark-lint:double-link
+  ✖  228:57   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  230:49   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  231:50   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  235:140  List item description must start with valid casing                                                                                     remark-lint:awesome-list-item
+  ✖  237:60   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  238:51   List item description must start with valid casing                                                                                     remark-lint:awesome-list-item
+  ✖  239:58   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  263:57   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  318:49   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  326:66   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  338:55   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  339:73   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  357:53   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  358:48   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  359:45   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  360:51   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  361:57   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  362:60   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  363:58   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  372:41   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  389:49   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  393:44   List item description must end with proper punctuation                                                                                 remark-lint:awesome-list-item
+  ✖  411:43   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  423:61   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  425:3    Duplicate link: https://github.com/openvinotoolkit/openvino                                                                            remark-lint:double-link
+  ✖  428:54   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  431:75   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  433:41   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  434:65   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  453:59   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  468:3    Duplicate link: https://github.com/logicalclocks/hopsworks                                                                             remark-lint:double-link
+  ✖  469:46   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  479:60   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  509:51   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  533:44   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  553:43   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  565:47   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  570:50   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  589:42   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  596:3    List item description should not start with the item name "Altair"                                                                     remark-lint:no-repeat-item-in-description
+  ✖  597:3    List item description should not start with the item name "Apache ECharts"                                                             remark-lint:no-repeat-item-in-description
+  ✖  599:61   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  604:58   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  606:54   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  610:42   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  618:65   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  626:58   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  665:3    List item description should not start with the item name "Anthropic"                                                                  remark-lint:no-repeat-item-in-description
+  ✖  666:3    List item description should not start with the item name "Anyscale"                                                                   remark-lint:no-repeat-item-in-description
+  ✖  671:3    List item description should not start with the item name "Azure Machine Learning"                                                     remark-lint:no-repeat-item-in-description
+  ✖  673:3    List item description should not start with the item name "Censius"                                                                    remark-lint:no-repeat-item-in-description
+  ✖  674:3    List item description should not start with the item name "Cerebras"                                                                   remark-lint:no-repeat-item-in-description
+  ✖  675:31   List item description must end with proper punctuation                                                                                 remark-lint:awesome-list-item
+  ✖  684:3    List item description should not start with the item name "deepsense.ai"                                                               remark-lint:no-repeat-item-in-description
+  ✖  684:40   List item description must start with valid casing                                                                                     remark-lint:awesome-list-item
+  ✖  688:3    List item description should not start with the item name "Fiddler"                                                                    remark-lint:no-repeat-item-in-description
+  ✖  689:3    List item description should not start with the item name "Gemesys"                                                                    remark-lint:no-repeat-item-in-description
+  ✖  691:3    List item description should not start with the item name "Gradient"                                                                   remark-lint:no-repeat-item-in-description
+  ✖  691:35   List item description must end with proper punctuation                                                                                 remark-lint:awesome-list-item
+  ✖  694:3    List item description should not start with the item name "Hugging Face"                                                               remark-lint:no-repeat-item-in-description
+  ✖  696:3    List item description should not start with the item name "InnerEye"                                                                   remark-lint:no-repeat-item-in-description
+  ✖  699:3    List item description should not start with the item name "Lambda Labs"                                                                remark-lint:no-repeat-item-in-description
+  ✖  700:3    List item description should not start with the item name "Kaggle"                                                                     remark-lint:no-repeat-item-in-description
+  ✖  702:3    List item description should not start with the item name "Kern AI"                                                                    remark-lint:no-repeat-item-in-description
+  ✖  705:3    List item description should not start with the item name "Modelplace"                                                                 remark-lint:no-repeat-item-in-description
+  ✖  709:3    List item description should not start with the item name "OctoML"                                                                     remark-lint:no-repeat-item-in-description
+  ✖  710:3    List item description should not start with the item name "OpenAI"                                                                     remark-lint:no-repeat-item-in-description
+  ✖  711:3    List item description should not start with the item name "Pinecone"                                                                   remark-lint:no-repeat-item-in-description
+  ✖  711:39   List item description must end with proper punctuation                                                                                 remark-lint:awesome-list-item
+  ✖  712:3    List item description should not start with the item name "Prodigy"                                                                    remark-lint:no-repeat-item-in-description
+  ✖  713:3    List item description should not start with the item name "RapidMiner"                                                                 remark-lint:no-repeat-item-in-description
+  ✖  714:3    List item description should not start with the item name "Replicate"                                                                  remark-lint:no-repeat-item-in-description
+  ✖  715:3    List item description should not start with the item name "Robust Intelligence"                                                        remark-lint:no-repeat-item-in-description
+  ✖  716:3    List item description should not start with the item name "SambaNova"                                                                  remark-lint:no-repeat-item-in-description
+  ✖  717:3    List item description should not start with the item name "Scale"                                                                      remark-lint:no-repeat-item-in-description
+  ✖  719:3    List item description should not start with the item name "SigOpt"                                                                     remark-lint:no-repeat-item-in-description
+  ✖  726:3    List item description should not start with the item name "Tecton"                                                                     remark-lint:no-repeat-item-in-description
+  ✖  728:3    List item description should not start with the item name "Vectara"                                                                    remark-lint:no-repeat-item-in-description
+  ✖  729:3    List item description should not start with the item name "Vertex AI"                                                                  remark-lint:no-repeat-item-in-description
+  ✖  730:42   List item link and description must be separated with a dash                                                                           remark-lint:awesome-list-item
+  ✖  733:3    List item description should not start with the item name "Zilliz"                                                                     remark-lint:no-repeat-item-in-description
+
+  41 warnings
+  148 errors
+

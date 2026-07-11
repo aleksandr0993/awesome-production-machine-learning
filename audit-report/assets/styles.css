@@ -1,0 +1,117 @@
+:root {
+  --bg: #f6f8fa;
+  --surface: #ffffff;
+  --text: #1f2328;
+  --muted: #656d76;
+  --border: #d0d7de;
+  --accent: #0969da;
+  --critical: #cf222e;
+  --high: #bc4c00;
+  --medium: #bf8703;
+  --low: #1a7f37;
+  --info: #656d76;
+  --shadow: 0 1px 3px rgba(31,35,40,.12);
+}
+[data-theme="dark"] {
+  --bg: #0d1117;
+  --surface: #161b22;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --border: #30363d;
+  --accent: #58a6ff;
+  --shadow: 0 1px 3px rgba(0,0,0,.4);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: var(--shadow);
+}
+header h1 { margin: 0; font-size: 1.25rem; }
+header p { margin: .25rem 0 0; color: var(--muted); font-size: .875rem; }
+.toolbar {
+  display: flex; flex-wrap: wrap; gap: .5rem; align-items: center;
+  margin-top: .75rem;
+}
+.toolbar input, .toolbar select, .toolbar button {
+  font: inherit; padding: .4rem .6rem; border-radius: 6px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+}
+.toolbar button, .btn { cursor: pointer; background: var(--accent); color: #fff; border-color: var(--accent); }
+.toolbar button.secondary { background: var(--surface); color: var(--text); }
+main { max-width: 1400px; margin: 0 auto; padding: 1rem 1.5rem 3rem; }
+.grid { display: grid; gap: 1rem; }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: var(--shadow);
+}
+.card h2, .card h3 { margin: 0 0 .75rem; font-size: 1rem; }
+.score { font-size: 2rem; font-weight: 700; }
+.score small { font-size: .75rem; color: var(--muted); font-weight: 400; display: block; }
+.badge {
+  display: inline-block; padding: .15rem .5rem; border-radius: 999px;
+  font-size: .75rem; font-weight: 600; text-transform: uppercase;
+}
+.badge.critical { background: #ffebe9; color: var(--critical); }
+.badge.high { background: #fff1e5; color: var(--high); }
+.badge.medium { background: #fff8c5; color: var(--medium); }
+.badge.low { background: #dafbe1; color: var(--low); }
+.badge.info { background: #f6f8fa; color: var(--info); }
+[data-theme="dark"] .badge.critical { background: #3d1214; }
+[data-theme="dark"] .badge.high { background: #3d1e00; }
+[data-theme="dark"] .badge.medium { background: #3d2e00; }
+[data-theme="dark"] .badge.low { background: #12261e; }
+.finding {
+  border: 1px solid var(--border); border-radius: 8px; margin-bottom: .75rem;
+  background: var(--surface); overflow: hidden;
+}
+.finding.fixed { opacity: .65; }
+.finding-header {
+  padding: .75rem 1rem; cursor: pointer; display: flex; gap: .5rem;
+  align-items: flex-start; flex-wrap: wrap;
+}
+.finding-header:hover { background: rgba(9,105,218,.05); }
+.finding-body {
+  display: none; padding: 0 1rem 1rem; border-top: 1px solid var(--border);
+  font-size: .875rem;
+}
+.finding.open .finding-body { display: block; }
+.finding-body pre {
+  background: var(--bg); padding: .75rem; border-radius: 6px; overflow: auto;
+  border: 1px solid var(--border); font-size: .8rem;
+}
+.finding-body code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.meta-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .5rem; }
+.chart-bar { display: flex; align-items: center; gap: .5rem; margin: .35rem 0; }
+.chart-bar .label { width: 100px; font-size: .8rem; color: var(--muted); }
+.chart-bar .bar-wrap { flex: 1; background: var(--bg); border-radius: 4px; height: 18px; overflow: hidden; }
+.chart-bar .bar { height: 100%; background: var(--accent); border-radius: 4px; }
+.heatmap { display: grid; gap: 2px; font-size: .65rem; }
+.heatmap-cell { padding: .35rem; text-align: center; border-radius: 3px; min-height: 28px; }
+.mermaid-wrap { overflow: auto; background: var(--bg); padding: 1rem; border-radius: 6px; }
+footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 2rem; }
+@media print {
+  header { position: static; }
+  .toolbar, .no-print { display: none !important; }
+  .finding-body { display: block !important; }
+}
+@media (max-width: 600px) {
+  main { padding: .75rem; }
+  .chart-bar .label { width: 70px; }
+}

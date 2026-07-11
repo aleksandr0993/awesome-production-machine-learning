@@ -1,0 +1,31 @@
+flowchart LR
+    subgraph Repo["Repository containers"]
+        MD["Markdown Content\nREADME.md + CONTRIBUTING"]
+        Assets["Static Assets\nimages/"]
+        CI["CI Container\nrelease.yml workflow"]
+        PagesCfg["_config.yml\nJekyll theme"]
+    end
+
+    subgraph GH["GitHub managed"]
+        GHPages["GitHub Pages renderer"]
+        GHActions["Actions runner\nubuntu-latest"]
+        GHRel["Releases API"]
+    end
+
+    subgraph Ext["External services"]
+        Shields["shields.io badges"]
+        ExtRepos["589 linked GitHub repos"]
+        PDFAction["EthicalML/markdown-to-pdf"]
+        RelAction["EthicalML/action-automatic-releases"]
+    end
+
+    MD --> GHPages
+    PagesCfg --> GHPages
+    Assets --> GHPages
+    CI --> GHActions
+    GHActions --> PDFAction
+    PDFAction --> MD
+    GHActions --> RelAction
+    RelAction --> GHRel
+    MD -.->|"HTTP badges"| Shields
+    MD -.->|"outbound links"| ExtRepos

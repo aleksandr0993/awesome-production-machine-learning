@@ -1,0 +1,52 @@
+{
+  "commands": [
+    {
+      "command": "git rev-parse --is-inside-work-tree",
+      "exit_code": 0,
+      "duration_ms": 200,
+      "result": "success",
+      "output": "true",
+      "category": "inventory"
+    },
+    {
+      "command": "npx awesome-lint README.md",
+      "exit_code": 1,
+      "duration_ms": 3500,
+      "result": "failed",
+      "output": "148 errors, 41 warnings",
+      "category": "lint"
+    },
+    {
+      "command": "python3 github HEAD link check (508 URLs)",
+      "exit_code": 0,
+      "duration_ms": 309528,
+      "result": "success",
+      "output": "4 broken GitHub links (404)",
+      "category": "link_check"
+    },
+    {
+      "command": "trufflehog filesystem .",
+      "exit_code": 2,
+      "duration_ms": 266,
+      "result": "failed",
+      "output": "trufflehog v2 requires git_url, not filesystem path",
+      "category": "secret_scan"
+    },
+    {
+      "command": "npm install / pytest / docker build",
+      "exit_code": null,
+      "duration_ms": 0,
+      "result": "not_applicable",
+      "output": "No application stack in repository",
+      "category": "build"
+    }
+  ],
+  "validation": {
+    "build": "N/A",
+    "tests": "N/A",
+    "lint": "FAIL (148 awesome-lint errors)",
+    "type_check": "N/A",
+    "dependency_scan": "MANUAL (no lockfiles)",
+    "secret_scan": "PARTIAL (grep only; trufflehog incompatible)"
+  }
+}

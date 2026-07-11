@@ -1,0 +1,123 @@
+{
+  "modules": [
+    {
+      "name": "README.md",
+      "purpose": "Primary curated list of 589 ML production tools across 30 sections",
+      "technologies": [
+        "Markdown",
+        "GitHub Flavored Markdown"
+      ],
+      "entry_points": [
+        "GitHub render",
+        "GitHub Pages",
+        "PDF release"
+      ],
+      "dependencies": [
+        "External GitHub repos (links)",
+        "shields.io badges"
+      ],
+      "risk_level": "medium",
+      "notes": "Monolithic 733-line file; primary maintenance surface"
+    },
+    {
+      "name": "images/",
+      "purpose": "Branding, video thumbnail, newsletter promo assets",
+      "technologies": [
+        "SVG",
+        "PNG",
+        "JPEG"
+      ],
+      "entry_points": [
+        "README embed",
+        "PDF workflow"
+      ],
+      "dependencies": [],
+      "risk_level": "low"
+    },
+    {
+      "name": ".github/workflows/release.yml",
+      "purpose": "Monthly PDF build and GitHub Release automation",
+      "technologies": [
+        "GitHub Actions",
+        "EthicalML/markdown-to-pdf"
+      ],
+      "entry_points": [
+        "cron: 0 0 1 * *",
+        "workflow_dispatch"
+      ],
+      "dependencies": [
+        "actions/checkout@v3",
+        "EthicalML/action-automatic-releases@latest"
+      ],
+      "risk_level": "high"
+    },
+    {
+      "name": "_config.yml",
+      "purpose": "Jekyll GitHub Pages theme configuration",
+      "technologies": [
+        "Jekyll",
+        "jekyll-theme-hacker"
+      ],
+      "entry_points": [
+        "GitHub Pages build"
+      ],
+      "dependencies": [
+        "GitHub Pages infra"
+      ],
+      "risk_level": "low"
+    },
+    {
+      "name": "CONTRIBUTING.md",
+      "purpose": "Contribution guidelines and decision process",
+      "technologies": [
+        "Markdown"
+      ],
+      "entry_points": [
+        "GitHub PR review reference"
+      ],
+      "dependencies": [],
+      "risk_level": "low"
+    }
+  ],
+  "dead_code": [],
+  "duplicates": [
+    {
+      "symbol": "CleverHans",
+      "lines": [
+        72,
+        228
+      ]
+    },
+    {
+      "symbol": "Concrete-ML",
+      "lines": [
+        111,
+        112
+      ]
+    },
+    {
+      "symbol": "OpenVINO",
+      "lines": [
+        204,
+        425
+      ]
+    }
+  ],
+  "todos_fixmes": [],
+  "generated_files": [],
+  "large_files": [
+    {
+      "file": "README.md",
+      "lines": 733,
+      "bytes": 157991
+    },
+    {
+      "file": "images/mleng.png",
+      "bytes": 673714
+    },
+    {
+      "file": "images/video.png",
+      "bytes": 505065
+    }
+  ]
+}

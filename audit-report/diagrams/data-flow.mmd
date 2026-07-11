@@ -1,0 +1,30 @@
+flowchart LR
+    subgraph Sources["Data sources"]
+        ContributorInput["Contributor PR edits"]
+        ExternalMeta["shields.io star counts"]
+        ExtProjects["External project repos"]
+    end
+
+    subgraph Processing["Processing (confirmed)"]
+        ManualReview["Manual maintainer review"]
+        Jekyll["Jekyll GitHub Pages build"]
+        PDFGen["markdown-to-pdf action"]
+    end
+
+    subgraph Storage["Storage"]
+        Git["Git repository"]
+        ReleaseArtifact["PDF in GitHub Releases"]
+    end
+
+    subgraph Consumers["Consumers"]
+        WebUser["Web readers"]
+        PDFUser["PDF downloaders"]
+        Citations["Academic citations via CITATION.cff"]
+    end
+
+    ContributorInput --> ManualReview --> Git
+    Git --> Jekyll --> WebUser
+    Git --> PDFGen --> ReleaseArtifact --> PDFUser
+    Git --> Citations
+    Git -.->|"embed badges"| ExternalMeta
+    Git -.->|"hyperlink"| ExtProjects

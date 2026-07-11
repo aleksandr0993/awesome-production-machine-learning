@@ -1,0 +1,21 @@
+flowchart TB
+    subgraph README_Module["README.md components"]
+        TOC["Quick links TOC\n27 section anchors"]
+        Sections["30 content sections\n589 list items"]
+        Badges["shields.io star badges\nper entry"]
+        Commercial["Commercial Platform\n70 entries"]
+    end
+
+    subgraph CI_Module["release.yml components"]
+        Trigger["Triggers:\nworkflow_dispatch + cron"]
+        Checkout["actions/checkout@v3"]
+        PDF["EthicalML/markdown-to-pdf@v1"]
+        Upload["upload-artifact@v3"]
+        AutoRel["action-automatic-releases@latest"]
+    end
+
+    TOC --> Sections
+    Sections --> Badges
+    Sections --> Commercial
+    Trigger --> Checkout --> PDF --> Upload --> AutoRel
+    PDF --> Sections

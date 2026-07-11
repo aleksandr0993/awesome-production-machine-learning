@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audit Report — Awesome Production Machine Learning</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Repository Audit Dashboard</h1>
+    <p>EthicalML/awesome-production-machine-learning · master · 2026-07-11 · Curated Awesome List</p>
+    <div class="toolbar no-print">
+      <input type="search" id="search" placeholder="Поиск findings..." style="min-width:200px">
+      <select id="filter-severity"><option value="">Severity</option><option>critical</option><option>high</option><option>medium</option><option>low</option><option>info</option></select>
+      <select id="filter-category"><option value="">Category</option><option>security</option><option>functional</option><option>operations</option><option>architecture</option><option>developer_experience</option><option>testing</option><option>maintainability</option><option>performance</option><option>documentation</option></select>
+      <select id="filter-confidence"><option value="">Confidence</option><option>high</option><option>medium</option><option>low</option></select>
+      <select id="filter-status"><option value="">Status</option><option>confirmed</option><option>probable</option><option>risk</option><option>improvement</option></select>
+      <select id="sort-by"><option value="priority">Sort: priority</option><option value="severity">Sort: severity</option><option value="id">Sort: id</option></select>
+      <button id="theme-toggle" class="secondary">🌓 Theme</button>
+      <button id="export-json" class="secondary">Export JSON</button>
+      <button id="export-csv" class="secondary">Export CSV</button>
+      <button id="print-btn" class="secondary">Print</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid grid-4" id="scores"></section>
+    <p id="methodology" style="font-size:.8rem;color:var(--muted);margin:1rem 0"></p>
+
+    <div class="grid grid-2">
+      <div class="card"><h2>Severity distribution</h2><div id="chart-severity"></div></div>
+      <div class="card"><h2>Category distribution</h2><div id="chart-category"></div></div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:1rem">
+      <div class="card"><h2>Top 10 risks</h2><div id="top-risks"></div></div>
+      <div class="card"><h2>Quick wins</h2><div id="quick-wins"></div></div>
+    </div>
+
+    <div class="card" style="margin-top:1rem">
+      <h2>Module × category heatmap (priority score sum)</h2>
+      <div id="heatmap"></div>
+    </div>
+
+    <div class="card" style="margin-top:1rem">
+      <h2>Validation status</h2>
+      <div id="validation"></div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:1rem">
+      <div class="card mermaid-wrap"><h2>System context</h2><div id="diagram-system"></div></div>
+      <div class="card mermaid-wrap"><h2>Trust boundaries</h2><div id="diagram-trust"></div></div>
+    </div>
+
+    <div class="card mermaid-wrap" style="margin-top:1rem">
+      <h2>CI/CD pipeline</h2>
+      <div id="diagram-cicd"></div>
+    </div>
+
+    <section style="margin-top:1.5rem">
+      <h2>Findings <span id="findings-count" style="font-size:.9rem;color:var(--muted)"></span></h2>
+      <div id="findings-list"></div>
+    </section>
+
+    <section style="margin-top:2rem">
+      <h2>Roadmap</h2>
+      <div id="roadmap"></div>
+    </section>
+  </main>
+
+  <footer>
+    Autonomous audit report — no telemetry. Fixed-state stored in localStorage only.<br>
+    Open: <code>cd audit-report && python3 -m http.server 8080</code> → http://localhost:8080
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
