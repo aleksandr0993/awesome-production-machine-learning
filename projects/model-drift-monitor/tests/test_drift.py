@@ -1,6 +1,7 @@
 import numpy as np
+import pytest
 
-from drift import PSI_THRESHOLD, _psi, feature_drift
+from drift import PSI_THRESHOLD, _psi, delayed_label_check, feature_drift
 from generate import generate_window
 from monitor import build_report, train_reference_model
 
@@ -53,3 +54,11 @@ def test_psi_counts_current_values_outside_reference_range():
     assert psi >= PSI_THRESHOLD
     assert amount["psi"] >= PSI_THRESHOLD
     assert amount["drifted"] is True
+
+
+def test_delayed_label_check_rejects_invalid_labels():
+    scores = np.linspace(0.1, 0.9, 4)
+    with pytest.raises(ValueError, match="0 or 1"):
+        delayed_label_check(np.array([0, 1, 0, 1]), scores, np.array([0, 1, 7, 1]), scores)
+    with pytest.raises(ValueError, match="both classes"):
+        delayed_label_check(np.array([0, 1, 0, 1]), scores, np.array([0, 0, 0, 0]), scores)

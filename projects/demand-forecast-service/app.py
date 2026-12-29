@@ -13,6 +13,8 @@ from pydantic import BaseModel, Field, field_validator
 
 from features import MIN_HISTORY_DAYS, features_from_history
 
+MAX_HISTORY_DAYS = 3650
+
 MODEL_PATH = Path(os.environ.get("MODEL_PATH", "models/model.joblib"))
 
 app = FastAPI(title="Demand Forecast Service", version="1.0.0")
@@ -48,6 +50,8 @@ class PredictRequest(BaseModel):
     def enough_history(cls, value: list[HistoryPoint]) -> list[HistoryPoint]:
         if len(value) < MIN_HISTORY_DAYS:
             raise ValueError(f"history must contain at least {MIN_HISTORY_DAYS} days")
+        if len(value) > MAX_HISTORY_DAYS:
+            raise ValueError(f"history must contain at most {MAX_HISTORY_DAYS} days")
         return value
 
 

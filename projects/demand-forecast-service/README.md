@@ -35,8 +35,8 @@ MLflow logs the same parameters and metrics under the local `mlruns/` directory.
 }
 ```
 
-`history` must contain at least 14 consecutive daily rows. Gaps and duplicate dates are rejected. `POST /predict/batch` accepts up to 100 records.
+`history` must contain at least 14 and at most 3650 consecutive daily rows. Gaps and duplicate dates are rejected. `POST /predict/batch` accepts up to 100 records.
 
 ## Limitations
 
-The series is synthetic. Promo is treated as a known calendar flag. The service forecasts one day ahead and does not claim performance on real retail demand.
+The series is synthetic. Promo is treated as a known calendar flag. The service forecasts one day ahead and does not claim performance on real retail demand. The API has no authentication and loads a local joblib artifact, so it is meant for local runs.

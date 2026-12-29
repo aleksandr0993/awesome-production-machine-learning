@@ -31,10 +31,10 @@ The drifted alert is driven by feature and prediction drift. The delayed-label A
 
 ## API
 
-`GET /health`
+`GET /health` returns 503 when the model artifact is missing.
 
-`POST /monitor` with `current` rows and an optional `reference` window. Each window needs at least 50 rows.
+`POST /monitor` with `current` rows and an optional `reference` window. Each window needs at least 50 rows and at most 5000 rows. Labels, when present, must be 0 or 1 and contain both classes. A supplied reference window is scored with a model trained on that reference.
 
 ## Limitations
 
-The windows are synthetic. Thresholds are demonstration defaults, not a production alerting policy.
+The windows are synthetic. Thresholds are demonstration defaults, not a production alerting policy. The API has no authentication and loads a local joblib artifact, so it is meant for local runs.

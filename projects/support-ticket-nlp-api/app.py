@@ -87,4 +87,9 @@ def classify_batch(payload: BatchTicketRequest) -> dict[str, Any]:
         raise HTTPException(status_code=422, detail="tickets must not be empty")
     if len(payload.tickets) > MAX_BATCH:
         raise HTTPException(status_code=422, detail=f"batch size limit is {MAX_BATCH}")
-    return {"predictions": [_classify(ticket.text) for ticket in payload.tickets]}
+    try:
+        return {"predictions": [_classify(ticket.text) for ticket in payload.tickets]}
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc

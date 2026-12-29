@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
 
 import joblib
@@ -14,7 +15,8 @@ from sklearn.pipeline import Pipeline
 from drift import delayed_label_check, feature_drift, prediction_drift
 from generate import DEFAULT_SEED, FEATURE_COLUMNS, generate_window
 
-MODEL_PATH = Path("models/model.joblib")
+PROJECT_DIR = Path(__file__).resolve().parent
+MODEL_PATH = Path(os.environ.get("MODEL_PATH", PROJECT_DIR / "models" / "model.joblib"))
 
 
 def train_reference_model(reference: pd.DataFrame, seed: int = DEFAULT_SEED) -> Pipeline:
@@ -32,8 +34,12 @@ def train_reference_model(reference: pd.DataFrame, seed: int = DEFAULT_SEED) -> 
             ),
         ]
     )
+    if "label" not in reference.columns or reference["label"].isna().any():
+        raise ValueError("reference labels are required to train a model")
     train_end = max(int(len(reference) * 0.7), 1)
     train = reference.iloc[:train_end]
+    if train["label"].nunique() < 2:
+        raise ValueError("reference training rows must contain both classes")
     model.fit(train[FEATURE_COLUMNS], train["label"])
     return model
 
@@ -43,10 +49,11 @@ def save_model(model: Pipeline, path: Path = MODEL_PATH) -> None:
     joblib.dump({"model": model, "feature_columns": FEATURE_COLUMNS}, path)
 
 
-def load_model(path: Path = MODEL_PATH) -> Pipeline:
-    if not path.exists():
-        raise FileNotFoundError(f"model artifact not found: {path}")
-    return joblib.load(path)["model"]
+def load_model(path: Path | None = None) -> Pipeline:
+    model_path = MODEL_PATH if path is None else path
+    if not model_path.exists():
+        raise FileNotFoundError(f"model artifact not found: {model_path}")
+    return joblib.load(model_path)["model"]
 
 
 def build_report(
@@ -98,9 +105,12 @@ def run_monitor(
     model: Pipeline | None = None,
     output: Path | None = None,
 ) -> dict:
+    custom_reference = reference is not None
     reference = generate_window(seed=DEFAULT_SEED, drifted=False) if reference is None else reference
     if model is None:
-        if MODEL_PATH.exists():
+        if custom_reference:
+            model = train_reference_model(reference)
+        elif MODEL_PATH.exists():
             model = load_model()
         else:
             model = train_reference_model(reference)

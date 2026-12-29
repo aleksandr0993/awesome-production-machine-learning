@@ -62,6 +62,19 @@ def prediction_drift(reference_scores: np.ndarray, current_scores: np.ndarray) -
     }
 
 
+def _require_binary_labels(labels: np.ndarray, window_name: str) -> np.ndarray:
+    values = pd.Series(labels)
+    if values.isna().any():
+        raise ValueError(f"{window_name} labels are required for the delayed-label check")
+    numeric = values.astype(int)
+    unique = set(numeric.unique())
+    if not unique.issubset({0, 1}):
+        raise ValueError(f"{window_name} labels must be 0 or 1")
+    if len(unique) < 2:
+        raise ValueError(f"{window_name} labels must contain both classes")
+    return numeric.to_numpy()
+
+
 def delayed_label_check(
     reference_labels: np.ndarray,
     reference_scores: np.ndarray,
@@ -72,6 +85,8 @@ def delayed_label_check(
         return None
     from sklearn.metrics import roc_auc_score
 
+    reference_labels = _require_binary_labels(reference_labels, "reference")
+    current_labels = _require_binary_labels(current_labels, "current")
     reference_auc = float(roc_auc_score(reference_labels, reference_scores))
     current_auc = float(roc_auc_score(current_labels, current_scores))
     drop = reference_auc - current_auc
