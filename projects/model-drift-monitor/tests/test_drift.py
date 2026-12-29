@@ -1,3 +1,6 @@
+import numpy as np
+
+from drift import PSI_THRESHOLD, _psi, feature_drift
 from generate import generate_window
 from monitor import build_report, train_reference_model
 
@@ -35,3 +38,18 @@ def test_report_schema():
         "thresholds",
     }
     assert report["delayed_labels"] is not None
+
+
+def test_psi_counts_current_values_outside_reference_range():
+    reference = generate_window(n_rows=400, seed=33, drifted=False)
+    current = reference.copy()
+    rng = np.random.default_rng(0)
+    shifted = rng.choice(len(current), size=40, replace=False)
+    current.loc[shifted, "amount"] = float(reference["amount"].max()) + 50.0
+
+    psi = _psi(reference["amount"].to_numpy(dtype=float), current["amount"].to_numpy(dtype=float))
+    amount = next(item for item in feature_drift(reference, current) if item["feature"] == "amount")
+
+    assert psi >= PSI_THRESHOLD
+    assert amount["psi"] >= PSI_THRESHOLD
+    assert amount["drifted"] is True

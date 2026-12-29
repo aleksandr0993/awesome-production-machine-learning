@@ -25,7 +25,7 @@ Both windows contain 800 rows. Alert thresholds are PSI 0.20, KS 0.15, and AUC d
 | Window | Feature drift | Prediction PSI | Holdout reference AUC | Current AUC | Alert |
 |---|---|---:|---:|---:|---|
 | Stable | none | 0.038 | 0.710 | 0.739 | no |
-| Drifted | amount, txn_count, recency_days | 8.450 | 0.710 | 0.696 | yes |
+| Drifted | amount, txn_count, recency_days | 8.464 | 0.710 | 0.696 | yes |
 
 The drifted alert is driven by feature and prediction drift. The delayed-label AUC drop on that window is 0.013, below the 0.08 threshold.
 

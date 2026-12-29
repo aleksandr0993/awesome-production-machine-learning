@@ -102,4 +102,9 @@ def predict_batch(payload: BatchPredictRequest) -> dict[str, Any]:
         raise HTTPException(status_code=422, detail="records must not be empty")
     if len(payload.records) > 100:
         raise HTTPException(status_code=422, detail="batch size limit is 100")
-    return {"predictions": [_predict_one(record) for record in payload.records]}
+    try:
+        return {"predictions": [_predict_one(record) for record in payload.records]}
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc

@@ -21,6 +21,14 @@ def _psi(reference: np.ndarray, current: np.ndarray, bins: int = 10) -> float:
         edges = np.linspace(reference.min(), reference.max() + 1e-9, bins + 1)
     ref_counts, _ = np.histogram(reference, bins=edges)
     cur_counts, _ = np.histogram(current, bins=edges)
+    # np.histogram drops values outside the reference edges. Count those
+    # observations in underflow and overflow bins so a tail shift is visible.
+    ref_counts = np.concatenate(
+        ([np.sum(reference < edges[0])], ref_counts, [np.sum(reference > edges[-1])])
+    )
+    cur_counts = np.concatenate(
+        ([np.sum(current < edges[0])], cur_counts, [np.sum(current > edges[-1])])
+    )
     ref_pct = np.clip(ref_counts / max(ref_counts.sum(), 1), 1e-6, None)
     cur_pct = np.clip(cur_counts / max(cur_counts.sum(), 1), 1e-6, None)
     return float(np.sum((cur_pct - ref_pct) * np.log(cur_pct / ref_pct)))

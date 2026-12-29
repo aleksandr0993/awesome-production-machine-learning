@@ -35,7 +35,7 @@ MLflow logs the same parameters and metrics under the local `mlruns/` directory.
 }
 ```
 
-`history` must contain at least 14 consecutive days. `POST /predict/batch` accepts up to 100 records.
+`history` must contain at least 14 consecutive daily rows. Gaps and duplicate dates are rejected. `POST /predict/batch` accepts up to 100 records.
 
 ## Limitations
 

@@ -16,3 +16,10 @@ def test_candidate_needs_minimum_lift():
     accepted = decide_promotion(candidate_auc=0.820, production_auc=0.810)
     assert rejected["promote"] is False
     assert accepted["promote"] is True
+
+
+def test_non_finite_auc_is_rejected():
+    first = decide_promotion(candidate_auc=float("nan"), production_auc=None)
+    later = decide_promotion(candidate_auc=0.81, production_auc=float("nan"))
+    assert first["promote"] is False
+    assert later["promote"] is False

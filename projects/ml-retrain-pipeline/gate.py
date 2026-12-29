@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import math
+
 MIN_AUC = 0.70
 MIN_AUC_LIFT = 0.005
 
@@ -12,6 +14,16 @@ def decide_promotion(
     min_auc: float = MIN_AUC,
     min_lift: float = MIN_AUC_LIFT,
 ) -> dict[str, object]:
+    if not math.isfinite(candidate_auc):
+        return {
+            "promote": False,
+            "reason": "candidate AUC is not finite",
+        }
+    if production_auc is not None and not math.isfinite(production_auc):
+        return {
+            "promote": False,
+            "reason": "production AUC is not finite",
+        }
     if candidate_auc < min_auc:
         return {
             "promote": False,

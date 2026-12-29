@@ -25,6 +25,8 @@ def _ensure_sorted(frame: pd.DataFrame) -> pd.DataFrame:
     out = out.sort_values("date").reset_index(drop=True)
     if out["date"].duplicated().any():
         raise ValueError("duplicate dates are not allowed")
+    if len(out) >= 2 and not out["date"].diff().iloc[1:].eq(pd.Timedelta(days=1)).all():
+        raise ValueError("history dates must be consecutive daily values")
     return out
 
 
