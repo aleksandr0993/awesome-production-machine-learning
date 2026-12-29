@@ -1,0 +1,5 @@
+services:
+  retrain:
+    build: .
+    volumes:
+      - ./artifacts:/app/artifacts

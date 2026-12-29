@@ -1,0 +1,17 @@
+{
+  "seed": 7,
+  "n_train": 626,
+  "n_test": 90,
+  "train_end": "2025-10-01",
+  "test_start": "2025-10-02",
+  "test_end": "2025-12-30",
+  "model": {
+    "mae": 3.2103741517483506,
+    "rmse": 3.973664869607408
+  },
+  "baseline_lag_7": {
+    "mae": 5.979844444444444,
+    "rmse": 8.180652292655722
+  },
+  "beats_baseline_rmse": true
+}
