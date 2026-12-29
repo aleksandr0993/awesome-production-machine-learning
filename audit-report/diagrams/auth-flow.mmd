@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant U as User
+    participant GH as GitHub.com
+    participant Pages as GitHub Pages
+
+    Note over U,Pages: No application authentication — public read-only content
+    U->>GH: GET /EthicalML/awesome-production-machine-learning
+    GH->>U: Render README.md (HTML)
+    U->>Pages: Optional Jekyll site
+    Pages->>U: Themed page (jekyll-theme-hacker)
+
+    Note over U,Pages: Contribution flow (GitHub OAuth — external to repo)
+    U->>GH: Fork + PR (authenticated via GitHub)
+    GH->>GH: Manual maintainer review (no CI gate)

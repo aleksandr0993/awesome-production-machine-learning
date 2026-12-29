@@ -1,0 +1,42 @@
+erDiagram
+    REPOSITORY ||--|| README : contains
+    README ||--|{ SECTION : has
+    SECTION ||--|{ LIST_ENTRY : contains
+    LIST_ENTRY ||--o| GITHUB_REPO : links_to
+    LIST_ENTRY ||--o| COMMERCIAL_URL : links_to
+    LIST_ENTRY ||--o| BADGE : embeds
+
+    REPOSITORY {
+        string name "awesome-production-machine-learning"
+        string type "curated_list"
+        int entries "589"
+        int sections "30"
+    }
+
+    SECTION {
+        string title
+        int line_start
+        int entry_count
+    }
+
+    LIST_ENTRY {
+        string display_name
+        string url
+        string description
+        int line_number
+    }
+
+    GITHUB_REPO {
+        string owner
+        string repo
+        int http_status "200 or 404"
+    }
+
+    BADGE {
+        string shields_url
+        string repo_slug
+    }
+
+    NOTE_FOR_AUDITOR {
+        string note "Logical ER model — not a database schema"
+    }

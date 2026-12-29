@@ -1,0 +1,26 @@
+flowchart TB
+    subgraph Dev["Developer machine"]
+        Clone["git clone"]
+        Edit["Edit README.md"]
+        PR["Open Pull Request"]
+    end
+
+    subgraph GitHub["GitHub"]
+        Master["master branch"]
+        Review["Manual review"]
+        Merge["Merge PR"]
+    end
+
+    subgraph Deploy["Deployment paths"]
+        Pages["GitHub Pages auto-build\n_config.yml + README"]
+        Cron["Monthly cron workflow"]
+        PDF["PDF artifact"]
+        Release["GitHub Release tag\nrelease-YYYY-MM-DD"]
+    end
+
+    Clone --> Edit --> PR --> Review --> Merge --> Master
+    Master --> Pages
+    Master --> Cron --> PDF --> Release
+
+    style Cron fill:#ffcdd2
+    note1["No staging environment — master is live"]

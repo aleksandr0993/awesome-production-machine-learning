@@ -1,0 +1,35 @@
+flowchart TB
+    subgraph External["External actors (assumed)"]
+        Reader["Readers / ML practitioners"]
+        Contributor["Contributors"]
+        Maintainer["Maintainers"]
+    end
+
+    subgraph GitHub["GitHub Platform (confirmed)"]
+        Repo["awesome-production-machine-learning repo"]
+        Pages["GitHub Pages (Jekyll)"]
+        Releases["GitHub Releases (PDF)"]
+        Actions["GitHub Actions"]
+    end
+
+    subgraph Content["Repository content (confirmed)"]
+        README["README.md — 589 curated entries"]
+        Images["images/ assets"]
+        Contrib["CONTRIBUTING.md"]
+    end
+
+    Reader -->|"Browse list"| Pages
+    Reader -->|"Clone / view"| Repo
+    Contributor -->|"Pull Request"| Repo
+    Maintainer -->|"Review & merge"| Repo
+    Repo --> README
+    Repo --> Images
+    Repo --> Contrib
+    Repo --> Pages
+    Actions -->|"Monthly cron"| Releases
+    Actions -->|"markdown-to-pdf"| README
+
+    classDef confirmed fill:#e8f5e9,stroke:#2e7d32
+    classDef assumed fill:#fff3e0,stroke:#ef6c00
+    class README,Images,Contrib,Actions,Pages,Releases confirmed
+    class Reader,Contributor,Maintainer assumed

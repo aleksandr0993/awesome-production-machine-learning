@@ -1,0 +1,35 @@
+{
+  "type": "documentation_repository",
+  "runtime_dependencies": [],
+  "ci_dependencies": [
+    {
+      "name": "actions/checkout",
+      "version": "v3",
+      "risk": "deprecated"
+    },
+    {
+      "name": "actions/upload-artifact",
+      "version": "v3",
+      "risk": "deprecated"
+    },
+    {
+      "name": "EthicalML/markdown-to-pdf",
+      "version": "v1",
+      "risk": "third_party"
+    },
+    {
+      "name": "EthicalML/action-automatic-releases",
+      "version": "latest",
+      "risk": "critical_supply_chain"
+    }
+  ],
+  "external_integrations": [
+    "GitHub Pages (Jekyll)",
+    "shields.io (star badges)",
+    "589 linked external GitHub repositories",
+    "YouTube, AWS, Azure, GCP commercial links"
+  ],
+  "lock_files": false,
+  "dependabot": false,
+  "sbom_available": false
+}

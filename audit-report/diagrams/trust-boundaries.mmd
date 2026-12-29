@@ -1,0 +1,30 @@
+flowchart TB
+    subgraph PublicInternet["Public Internet — untrusted"]
+        User["Anonymous reader"]
+        Contributor["External contributor"]
+    end
+
+    subgraph GitHubTrust["GitHub trust boundary"]
+        Repo["Repository contents"]
+        ActionsRunner["Actions runner"]
+        GHPages["GitHub Pages"]
+    end
+
+    subgraph ThirdParty["Third-party — partially trusted"]
+        EthicalMLActions["EthicalML custom actions"]
+        ShieldsIO["shields.io"]
+        LinkedRepos["589 external repos"]
+    end
+
+    User -->|"HTTPS read"| GHPages
+    User -->|"HTTPS read"| Repo
+    Contributor -->|"PR (untrusted input)"| Repo
+    Repo -->|"checkout"| ActionsRunner
+    ActionsRunner -->|"executes"| EthicalMLActions
+    EthicalMLActions -->|"GITHUB_TOKEN"| Repo
+    Repo -->|"badge requests"| ShieldsIO
+    User -->|"follows links"| LinkedRepos
+
+    style PublicInternet fill:#ffebee
+    style GitHubTrust fill:#e3f2fd
+    style ThirdParty fill:#fff8e1

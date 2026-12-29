@@ -1,0 +1,1626 @@
+{
+  "meta": {
+    "repository": "awesome-production-machine-learning",
+    "repository_path": "/workspace",
+    "branch": "master",
+    "audit_date": "2026-07-11",
+    "project_type": "curated_awesome_list",
+    "total_entries": 589,
+    "total_sections": 30,
+    "link_health_github": {
+      "checked": 508,
+      "broken": 4,
+      "rate": 0.992
+    },
+    "confidence_level": "high"
+  },
+  "scores": {
+    "methodology": {
+      "health": "0.25*link(99.2) + 0.25*content(70) + 0.20*ci(45) + 0.15*lint(25) + 0.15*security(72) ≈ 64",
+      "security": "CI supply chain risks; no runtime attack surface; no hardcoded secrets",
+      "reliability": "99.2% GitHub links OK; no automated link-rot prevention",
+      "maintainability": "Duplicates, alphabetical drift, monolithic README, 148 lint errors",
+      "test_maturity": "No validation automation in repository"
+    },
+    "health": 64,
+    "security": 72,
+    "reliability": 58,
+    "maintainability": 55,
+    "test_maturity": 28
+  },
+  "summary": {
+    "critical": 0,
+    "high": 5,
+    "medium": 11,
+    "low": 8,
+    "info": 1,
+    "confirmed": 22,
+    "probable": 1,
+    "risk": 1,
+    "improvement": 1,
+    "total": 25
+  },
+  "findings": [
+    {
+      "id": "BUG-001",
+      "title": "Fedlearner mislabeled as Concrete-ML",
+      "category": "functional",
+      "severity": "high",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 112,
+        "end_line": 112,
+        "symbol": "Privacy Preserving ML"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "Line 112 uses name Concrete-ML but links to bytedance/fedlearner.",
+      "evidence": [
+        "L111: zama-ai/concrete-ml",
+        "L112: bytedance/fedlearner labeled Concrete-ML"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:112"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "Line 112 uses name Concrete-ML but links to bytedance/fedlearner."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "* [Fedlearner](https://github.com/bytedance/fedlearner) - Fedlearner is...",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.1
+      },
+      "priority": {
+        "score": 82,
+        "rationale": "Fedlearner mislabeled as Concrete-ML"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-002",
+      "title": "Duplicate CleverHans entries",
+      "category": "functional",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 72,
+        "end_line": 228,
+        "symbol": "CleverHans"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "Same URL in Explaining (L72) and Adversarial Robustness (L228). Violates CONTRIBUTING L14.",
+      "evidence": [
+        "grep CleverHans: lines 72, 228"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:72"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "Same URL in Explaining (L72) and Adversarial Robustness (L228). Violates CONTRIBUTING L14."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "S",
+        "approximate_engineering_days": 0.25
+      },
+      "priority": {
+        "score": 65,
+        "rationale": "Duplicate CleverHans entries"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-003",
+      "title": "Duplicate OpenVINO entries",
+      "category": "functional",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 204,
+        "end_line": 425,
+        "symbol": "OpenVINO"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "Identical entries in Model Serving (L204) and Optimized Computation (L425).",
+      "evidence": [
+        "Identical URL and description"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:204"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "Identical entries in Model Serving (L204) and Optimized Computation (L425)."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.1
+      },
+      "priority": {
+        "score": 60,
+        "rationale": "Duplicate OpenVINO entries"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-004",
+      "title": "Broken link: Skater (404)",
+      "category": "functional",
+      "severity": "high",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 99,
+        "end_line": 99,
+        "symbol": "Skater"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "https://github.com/datascienceinc/Skater returns HTTP 404.",
+      "evidence": [
+        "raw-scans/github-link-check.json",
+        "curl HEAD 404"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:99"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "https://github.com/datascienceinc/Skater returns HTTP 404."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "S",
+        "approximate_engineering_days": 0.5
+      },
+      "priority": {
+        "score": 78,
+        "rationale": "Broken link: Skater (404)"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-005",
+      "title": "Broken link: LLMonitor (404)",
+      "category": "functional",
+      "severity": "high",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 191,
+        "end_line": 191,
+        "symbol": "LLMonitor"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "https://github.com/LLMonitor/llmonitor returns HTTP 404.",
+      "evidence": [
+        "HEAD 404",
+        "Added in a268cb4"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:191"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "https://github.com/LLMonitor/llmonitor returns HTTP 404."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "S",
+        "approximate_engineering_days": 0.5
+      },
+      "priority": {
+        "score": 76,
+        "rationale": "Broken link: LLMonitor (404)"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-006",
+      "title": "Broken link: AdaptNLP (404)",
+      "category": "functional",
+      "severity": "high",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 518,
+        "end_line": 518,
+        "symbol": "AdaptNLP"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "https://github.com/Novetta/adaptnlp returns HTTP 404.",
+      "evidence": [
+        "HEAD 404"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:518"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "https://github.com/Novetta/adaptnlp returns HTTP 404."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "S",
+        "approximate_engineering_days": 0.5
+      },
+      "priority": {
+        "score": 74,
+        "rationale": "Broken link: AdaptNLP (404)"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-007",
+      "title": "StableLM URL typo StableLMy",
+      "category": "functional",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 548,
+        "end_line": 548,
+        "symbol": "StableLM"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "URL typo causes 404: Stability-AI/StableLMy vs StableLM.",
+      "evidence": [
+        "HEAD 404 on typo URL"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:548"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "URL typo causes 404: Stability-AI/StableLMy vs StableLM."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "https://github.com/Stability-AI/StableLM",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.05
+      },
+      "priority": {
+        "score": 70,
+        "rationale": "StableLM URL typo StableLMy"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-008",
+      "title": "OpenVINO badge wrong repo",
+      "category": "functional",
+      "severity": "low",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 204,
+        "end_line": 204,
+        "symbol": "OpenVINO"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "Badge uses openvino_tensorflow; link uses openvino.",
+      "evidence": [
+        "Badge slug mismatch"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:204"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "Badge uses openvino_tensorflow; link uses openvino."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.05
+      },
+      "priority": {
+        "score": 35,
+        "rationale": "OpenVINO badge wrong repo"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-009",
+      "title": "26 alphabetical order violations",
+      "category": "maintainability",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 102,
+        "end_line": 706,
+        "symbol": "multiple sections"
+      },
+      "affected_components": [
+        "maintainability"
+      ],
+      "description": "CONTRIBUTING requires alphabetical order; 26 violations detected.",
+      "evidence": [
+        "L102 Themis/themis-ml",
+        "L700 Kaggle after Lambda Labs"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:102"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "CONTRIBUTING requires alphabetical order; 26 violations detected."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "M",
+        "approximate_engineering_days": 1.0
+      },
+      "priority": {
+        "score": 55,
+        "rationale": "26 alphabetical order violations"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-010",
+      "title": "Arthur typo Authur",
+      "category": "functional",
+      "severity": "low",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 670,
+        "end_line": 670,
+        "symbol": "Arthur"
+      },
+      "affected_components": [
+        "functional"
+      ],
+      "description": "Description says 'Authur' instead of 'Arthur'.",
+      "evidence": [
+        "L670 text"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:670"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "Description says 'Authur' instead of 'Arthur'."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.02
+      },
+      "priority": {
+        "score": 25,
+        "rationale": "Arthur typo Authur"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-011",
+      "title": "Ultralytics missing dash separator",
+      "category": "maintainability",
+      "severity": "low",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 730,
+        "end_line": 730,
+        "symbol": "Ultralytics"
+      },
+      "affected_components": [
+        "maintainability"
+      ],
+      "description": "awesome-list-item format requires ' - ' before description.",
+      "evidence": [
+        "awesome-lint L730"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:730"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "awesome-list-item format requires ' - ' before description."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.02
+      },
+      "priority": {
+        "score": 30,
+        "rationale": "Ultralytics missing dash separator"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "BUG-012",
+      "title": "ART entry extra parenthesis",
+      "category": "maintainability",
+      "severity": "low",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 232,
+        "end_line": 232,
+        "symbol": "ART"
+      },
+      "affected_components": [
+        "maintainability"
+      ],
+      "description": "Display name: Adversarial Robustness Toolbox (ART)) — extra ')'.",
+      "evidence": [
+        "L232"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:232"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "Display name: Adversarial Robustness Toolbox (ART)) — extra ')'."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.02
+      },
+      "priority": {
+        "score": 28,
+        "rationale": "ART entry extra parenthesis"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "SEC-001",
+      "title": "GitHub Action pinned to @latest",
+      "category": "security",
+      "severity": "high",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": "CWE-829",
+      "owasp": "A08:2021",
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 32,
+        "end_line": 32,
+        "symbol": "action-automatic-releases"
+      },
+      "affected_components": [
+        "security"
+      ],
+      "description": "EthicalML/action-automatic-releases@latest is a moving target — supply chain risk.",
+      "evidence": [
+        "L32 uses @latest"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "Supply chain via CI"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect .github/workflows/release.yml:32"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "EthicalML/action-automatic-releases@latest is a moving target — supply chain risk."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "uses: EthicalML/action-automatic-releases@<sha>",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "S",
+        "approximate_engineering_days": 0.25
+      },
+      "priority": {
+        "score": 85,
+        "rationale": "GitHub Action pinned to @latest"
+      },
+      "references": [
+        ".github/workflows/release.yml"
+      ]
+    },
+    {
+      "id": "SEC-002",
+      "title": "Deprecated GitHub Actions v3",
+      "category": "security",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": "CWE-1104",
+      "owasp": null,
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 19,
+        "end_line": 28,
+        "symbol": "checkout/upload-artifact"
+      },
+      "affected_components": [
+        "security"
+      ],
+      "description": "actions/checkout@v3 and upload-artifact@v3 are deprecated.",
+      "evidence": [
+        "L19, L28"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "Supply chain via CI"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect .github/workflows/release.yml:19"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "actions/checkout@v3 and upload-artifact@v3 are deprecated."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.1
+      },
+      "priority": {
+        "score": 58,
+        "rationale": "Deprecated GitHub Actions v3"
+      },
+      "references": [
+        ".github/workflows/release.yml"
+      ]
+    },
+    {
+      "id": "SEC-003",
+      "title": "Missing workflow permissions block",
+      "category": "security",
+      "severity": "medium",
+      "confidence": "medium",
+      "status": "probable",
+      "cwe": "CWE-269",
+      "owasp": null,
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 12,
+        "end_line": 38,
+        "symbol": "converttopdf"
+      },
+      "affected_components": [
+        "security"
+      ],
+      "description": "No explicit least-privilege permissions for GITHUB_TOKEN.",
+      "evidence": [
+        "No permissions: key"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "Supply chain via CI"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect .github/workflows/release.yml:12"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "No explicit least-privilege permissions for GITHUB_TOKEN."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.1
+      },
+      "priority": {
+        "score": 62,
+        "rationale": "Missing workflow permissions block"
+      },
+      "references": [
+        ".github/workflows/release.yml"
+      ]
+    },
+    {
+      "id": "SEC-004",
+      "title": "No secret scanning in CI",
+      "category": "security",
+      "severity": "low",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": "CWE-798",
+      "owasp": null,
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 1,
+        "end_line": 38,
+        "symbol": "workflow"
+      },
+      "affected_components": [
+        "security"
+      ],
+      "description": "No automated secret detection on PRs.",
+      "evidence": [
+        "Single workflow; no gitleaks"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "Supply chain via CI"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect .github/workflows/release.yml:1"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "No automated secret detection on PRs."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "S",
+        "approximate_engineering_days": 0.5
+      },
+      "priority": {
+        "score": 40,
+        "rationale": "No secret scanning in CI"
+      },
+      "references": [
+        ".github/workflows/release.yml"
+      ]
+    },
+    {
+      "id": "OPS-001",
+      "title": "No CI on pull requests",
+      "category": "operations",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 5,
+        "end_line": 10,
+        "symbol": "on:"
+      },
+      "affected_components": [
+        "operations"
+      ],
+      "description": "Workflow only runs on schedule and manual dispatch — not on PRs.",
+      "evidence": [
+        "No pull_request trigger",
+        "Comment incorrectly mentions pushes"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect .github/workflows/release.yml:5"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "Workflow only runs on schedule and manual dispatch — not on PRs."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "M",
+        "approximate_engineering_days": 1.0
+      },
+      "priority": {
+        "score": 72,
+        "rationale": "No CI on pull requests"
+      },
+      "references": [
+        ".github/workflows/release.yml"
+      ]
+    },
+    {
+      "id": "OPS-002",
+      "title": "Workflow filename/comment mismatch",
+      "category": "operations",
+      "severity": "low",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": ".github/workflows/release.yml",
+        "start_line": 1,
+        "end_line": 4,
+        "symbol": "header"
+      },
+      "affected_components": [
+        "operations"
+      ],
+      "description": "Header says convert-to-pdf.yml; file is release.yml.",
+      "evidence": [
+        "L1 comment mismatch"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect .github/workflows/release.yml:1"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "Header says convert-to-pdf.yml; file is release.yml."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.05
+      },
+      "priority": {
+        "score": 22,
+        "rationale": "Workflow filename/comment mismatch"
+      },
+      "references": [
+        ".github/workflows/release.yml"
+      ]
+    },
+    {
+      "id": "OPS-003",
+      "title": "No Dependabot configuration",
+      "category": "operations",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": ".github/",
+        "start_line": 0,
+        "end_line": 0,
+        "symbol": "dependabot"
+      },
+      "affected_components": [
+        "operations"
+      ],
+      "description": "No dependabot.yml for github-actions updates.",
+      "evidence": [
+        "No .github/dependabot.yml"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect .github/:0"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "No dependabot.yml for github-actions updates."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.1
+      },
+      "priority": {
+        "score": 50,
+        "rationale": "No Dependabot configuration"
+      },
+      "references": [
+        ".github/"
+      ]
+    },
+    {
+      "id": "ARCH-001",
+      "title": "Monolithic README architecture",
+      "category": "architecture",
+      "severity": "medium",
+      "confidence": "medium",
+      "status": "risk",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 1,
+        "end_line": 733,
+        "symbol": "README.md"
+      },
+      "affected_components": [
+        "architecture"
+      ],
+      "description": "589 entries in single 158KB file — merge conflict and review scalability risk.",
+      "evidence": [
+        "733 lines",
+        "No docs/sections split"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:1"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "589 entries in single 158KB file — merge conflict and review scalability risk."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "L",
+        "approximate_engineering_days": 5.0
+      },
+      "priority": {
+        "score": 48,
+        "rationale": "Monolithic README architecture"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "DX-001",
+      "title": "148 awesome-lint errors",
+      "category": "developer_experience",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 1,
+        "end_line": 733,
+        "symbol": "README.md"
+      },
+      "affected_components": [
+        "developer_experience"
+      ],
+      "description": "awesome-lint reports 148 errors (format, alphabetical, descriptions).",
+      "evidence": [
+        "raw-scans/awesome-lint.txt"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:1"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "awesome-lint reports 148 errors (format, alphabetical, descriptions)."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "L",
+        "approximate_engineering_days": 3.0
+      },
+      "priority": {
+        "score": 52,
+        "rationale": "148 awesome-lint errors"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "DX-002",
+      "title": "Commercial Platform description lint violations",
+      "category": "developer_experience",
+      "severity": "low",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "README.md",
+        "start_line": 663,
+        "end_line": 733,
+        "symbol": "Commercial Platform"
+      },
+      "affected_components": [
+        "developer_experience"
+      ],
+      "description": "30+ entries repeat item name at start of description.",
+      "evidence": [
+        "awesome-lint no-repeat-item-in-description"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect README.md:663"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "30+ entries repeat item name at start of description."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "M",
+        "approximate_engineering_days": 1.5
+      },
+      "priority": {
+        "score": 32,
+        "rationale": "Commercial Platform description lint violations"
+      },
+      "references": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "TEST-001",
+      "title": "No automated validation suite",
+      "category": "testing",
+      "severity": "medium",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "/",
+        "start_line": 0,
+        "end_line": 0,
+        "symbol": "repository"
+      },
+      "affected_components": [
+        "testing"
+      ],
+      "description": "No tests, scripts, or pre-commit hooks for link/lint validation.",
+      "evidence": [
+        "No tests/ directory"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect /:0"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "No tests, scripts, or pre-commit hooks for link/lint validation."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "M",
+        "approximate_engineering_days": 2.0
+      },
+      "priority": {
+        "score": 68,
+        "rationale": "No automated validation suite"
+      },
+      "references": [
+        "/"
+      ]
+    },
+    {
+      "id": "PERF-001",
+      "title": "Large image assets",
+      "category": "performance",
+      "severity": "low",
+      "confidence": "medium",
+      "status": "improvement",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "images/",
+        "start_line": 0,
+        "end_line": 0,
+        "symbol": "images"
+      },
+      "affected_components": [
+        "performance"
+      ],
+      "description": "mleng.png (674KB) and video.png (505KB) increase clone size.",
+      "evidence": [
+        "ls -la images/"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect images/:0"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "mleng.png (674KB) and video.png (505KB) increase clone size."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "S",
+        "approximate_engineering_days": 0.5
+      },
+      "priority": {
+        "score": 20,
+        "rationale": "Large image assets"
+      },
+      "references": [
+        "images/"
+      ]
+    },
+    {
+      "id": "DOC-001",
+      "title": "CONTRIBUTING typos",
+      "category": "documentation",
+      "severity": "info",
+      "confidence": "high",
+      "status": "confirmed",
+      "cwe": null,
+      "owasp": null,
+      "location": {
+        "file": "CONTRIBUTING.md",
+        "start_line": 7,
+        "end_line": 16,
+        "symbol": "Considerations"
+      },
+      "affected_components": [
+        "documentation"
+      ],
+      "description": "'bare in mind' and 'increase changes' typos.",
+      "evidence": [
+        "L7, L16"
+      ],
+      "trigger": [
+        "PR merge",
+        "Scheduled release",
+        "User reads README"
+      ],
+      "impact": [
+        "Content quality",
+        "Trust",
+        "Maintainability"
+      ],
+      "attack_or_failure_scenario": [
+        "User hits 404 link"
+      ],
+      "reproduction": {
+        "prerequisites": [],
+        "steps": [
+          "Inspect CONTRIBUTING.md:7"
+        ],
+        "expected_result": "Compliant behavior",
+        "actual_result": "'bare in mind' and 'increase changes' typos."
+      },
+      "recommendation": {
+        "immediate_fix": "See patch_example",
+        "long_term_fix": "Automate in CI"
+      },
+      "patch_example": "",
+      "verification": [
+        "Re-run audit check"
+      ],
+      "effort": {
+        "estimate": "XS",
+        "approximate_engineering_days": 0.05
+      },
+      "priority": {
+        "score": 10,
+        "rationale": "CONTRIBUTING typos"
+      },
+      "references": [
+        "CONTRIBUTING.md"
+      ]
+    }
+  ]
+}

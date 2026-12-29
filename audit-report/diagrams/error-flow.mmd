@@ -1,0 +1,20 @@
+flowchart TD
+    Error["Error detected\n(e.g. 404 link, lint fail, CI compromise)"]
+    Log["Logging"]
+    Retry["Retry"]
+    Fallback["Fallback"]
+    UserResp["User response"]
+    Metric["Metrics"]
+    Alert["Alert"]
+
+    Error --> Log
+    Log -.->|"MISSING: no CI logs on PR"| Retry
+    Retry -.->|"MISSING: no link re-check loop"| Fallback
+    Fallback -.->|"MISSING: no fallback content"| UserResp
+    UserResp -->|"User sees 404 on external click"| Metric
+    Metric -.->|"MISSING: no metrics"| Alert
+    Alert -.->|"MISSING: no alerting"| Maintainer["Maintainer discovers via issue"]
+
+    style Log fill:#fff9c4
+    style Metric fill:#ffcdd2
+    style Alert fill:#ffcdd2

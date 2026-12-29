@@ -1,0 +1,289 @@
+{
+  "phases": [
+    {
+      "id": "phase-0",
+      "name": "Emergency",
+      "timeline": "immediate",
+      "goal": "No critical runtime issues; fix supply chain pin",
+      "items": [
+        {
+          "id": "P0-1",
+          "task": "Pin action-automatic-releases to immutable SHA",
+          "finding_ids": [
+            "SEC-001"
+          ],
+          "reason": "Floating @latest tag in release automation",
+          "risk": "high",
+          "effect": "Reduces supply chain compromise blast radius",
+          "dependencies": [],
+          "effort": "S",
+          "priority": 95,
+          "done_criteria": "Workflow uses full SHA; release still succeeds"
+        }
+      ]
+    },
+    {
+      "id": "phase-1",
+      "name": "Stabilization",
+      "timeline": "1-2 weeks",
+      "goal": "Fix broken links and content errors; add PR CI",
+      "items": [
+        {
+          "id": "P1-1",
+          "task": "Fix 4 broken GitHub links and StableLM typo",
+          "finding_ids": [
+            "BUG-004",
+            "BUG-005",
+            "BUG-006",
+            "BUG-007"
+          ],
+          "reason": "Confirmed 404 links degrade list credibility",
+          "risk": "high",
+          "effect": "99.2% → 100% GitHub link health",
+          "dependencies": [],
+          "effort": "S",
+          "priority": 90,
+          "done_criteria": "HEAD check returns 200 for all GitHub URLs"
+        },
+        {
+          "id": "P1-2",
+          "task": "Fix Concrete-ML / Fedlearner mislabel and duplicates",
+          "finding_ids": [
+            "BUG-001",
+            "BUG-002",
+            "BUG-003"
+          ],
+          "reason": "CONTRIBUTING policy violations",
+          "risk": "medium",
+          "effect": "Content integrity restored",
+          "dependencies": [],
+          "effort": "S",
+          "priority": 82,
+          "done_criteria": "No duplicate URLs across sections"
+        },
+        {
+          "id": "P1-3",
+          "task": "Add pull_request CI: awesome-lint + link check",
+          "finding_ids": [
+            "OPS-001",
+            "TEST-001",
+            "DX-001"
+          ],
+          "reason": "No quality gate on PRs",
+          "risk": "high",
+          "effect": "Prevents regressions",
+          "dependencies": [
+            "P1-1"
+          ],
+          "effort": "M",
+          "priority": 88,
+          "done_criteria": "PR with broken link fails CI"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "name": "Hardening",
+      "timeline": "2-4 weeks",
+      "goal": "CI security and dependency hygiene",
+      "items": [
+        {
+          "id": "P2-1",
+          "task": "Upgrade actions to v4; add permissions block",
+          "finding_ids": [
+            "SEC-002",
+            "SEC-003"
+          ],
+          "reason": "Deprecated actions and excessive token scope",
+          "risk": "medium",
+          "effect": "Hardened release pipeline",
+          "dependencies": [
+            "P0-1"
+          ],
+          "effort": "S",
+          "priority": 70,
+          "done_criteria": "Workflow uses v4 + explicit permissions"
+        },
+        {
+          "id": "P2-2",
+          "task": "Add Dependabot for github-actions",
+          "finding_ids": [
+            "OPS-003"
+          ],
+          "reason": "No automated action updates",
+          "risk": "medium",
+          "effect": "Continuous dependency hygiene",
+          "dependencies": [],
+          "effort": "XS",
+          "priority": 55,
+          "done_criteria": "dependabot.yml present; PRs opened"
+        },
+        {
+          "id": "P2-3",
+          "task": "Monthly scheduled link check workflow",
+          "finding_ids": [
+            "TEST-001",
+            "BUG-004"
+          ],
+          "reason": "Link rot is inevitable without periodic scans",
+          "risk": "medium",
+          "effect": "Proactive dead link detection",
+          "dependencies": [
+            "P1-3"
+          ],
+          "effort": "M",
+          "priority": 65,
+          "done_criteria": "Scheduled job opens issue on broken links"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "name": "Architecture",
+      "timeline": "1-2 months",
+      "goal": "Improve maintainability at scale",
+      "items": [
+        {
+          "id": "P3-1",
+          "task": "Resolve 26 alphabetical order violations",
+          "finding_ids": [
+            "BUG-009"
+          ],
+          "reason": "CONTRIBUTING compliance",
+          "risk": "low",
+          "effect": "Easier PR review",
+          "dependencies": [
+            "P1-3"
+          ],
+          "effort": "M",
+          "priority": 50,
+          "done_criteria": "0 alphabetical violations"
+        },
+        {
+          "id": "P3-2",
+          "task": "Evaluate modular README (docs/sections/*.md)",
+          "finding_ids": [
+            "ARCH-001"
+          ],
+          "reason": "Monolithic file causes merge conflicts",
+          "risk": "medium",
+          "effect": "Parallel contributions",
+          "dependencies": [
+            "P1-3"
+          ],
+          "effort": "L",
+          "priority": 45,
+          "done_criteria": "CI assembles README from sections"
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "name": "Product and DX",
+      "timeline": "ongoing",
+      "goal": "Polish and awesome-list compliance",
+      "items": [
+        {
+          "id": "P4-1",
+          "task": "Fix 148 awesome-lint errors (prioritize functional)",
+          "finding_ids": [
+            "DX-001",
+            "DX-002",
+            "BUG-010",
+            "BUG-011",
+            "BUG-012"
+          ],
+          "reason": "awesome list standard compliance",
+          "risk": "low",
+          "effect": "Official awesome list eligibility",
+          "dependencies": [
+            "P1-3"
+          ],
+          "effort": "L",
+          "priority": 40,
+          "done_criteria": "awesome-lint exits 0"
+        },
+        {
+          "id": "P4-2",
+          "task": "Compress images/ assets",
+          "finding_ids": [
+            "PERF-001"
+          ],
+          "reason": "Reduce clone and PDF size",
+          "risk": "low",
+          "effect": "Faster clone",
+          "dependencies": [],
+          "effort": "S",
+          "priority": 20,
+          "done_criteria": "images/ total size < 500KB"
+        }
+      ]
+    },
+    {
+      "id": "phase-5",
+      "name": "Future",
+      "timeline": "6+ months",
+      "goal": "Maturity and ecosystem integration",
+      "items": [
+        {
+          "id": "P5-1",
+          "task": "Add JSON API export of list entries for programmatic consumption",
+          "finding_ids": [],
+          "reason": "Enable tooling integrations",
+          "risk": "low",
+          "effect": "Better DX for downstream tools",
+          "dependencies": [
+            "P3-2"
+          ],
+          "effort": "M",
+          "priority": 25,
+          "done_criteria": "data/tools.json generated in CI"
+        },
+        {
+          "id": "P5-2",
+          "task": "Star count / last-commit freshness badges automation",
+          "finding_ids": [],
+          "reason": "CONTRIBUTING requires active maintenance",
+          "risk": "low",
+          "effect": "Automated staleness detection",
+          "dependencies": [
+            "P2-3"
+          ],
+          "effort": "L",
+          "priority": 30,
+          "done_criteria": "Stale entries flagged quarterly"
+        }
+      ]
+    }
+  ],
+  "quick_wins": [
+    "BUG-007",
+    "BUG-010",
+    "BUG-011",
+    "BUG-012",
+    "OPS-002",
+    "DOC-001",
+    "SEC-002"
+  ],
+  "critical_path": [
+    "P0-1",
+    "P1-1",
+    "P1-3",
+    "P2-1",
+    "P3-2"
+  ],
+  "parallel_tracks": [
+    [
+      "P1-1",
+      "P1-2"
+    ],
+    [
+      "P2-2",
+      "P4-2"
+    ],
+    [
+      "BUG-009",
+      "DX-002"
+    ]
+  ]
+}
