@@ -9,7 +9,7 @@ The key things to bare in mind when contributing a new list are the following:
 * This is not an exhaustive listing
 * Repository should ideally be at least six months old and actively maintained
 * Project should ideally have 100+ stars
-* Pull requests that change `README.md` are checked by CI (`awesome-lint` and a link checker)
+* Pull requests that change `README.md` are checked by CI: the link checker fails on dead links and unverified GitHub URLs, and `awesome-lint` fails on findings that are not already listed in `scripts/awesome-lint-baseline.json`
 * All contributions must be done in alphabetical order relative to the section
 * The library should not be repeated across more than one section
 * In order to propose a new section, please add an issue first for discussion

@@ -1,0 +1,569 @@
+{
+  "awesome_lint_version": "2.3.0",
+  "findings": [
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Huggingface\" should be written as \"Hugging Face\" (if referring to the technology)",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Postgres\" should be written as \"PostgreSQL\" (if referring to the technology)",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Pytorch\" should be written as \"PyTorch\" (if referring to the technology)",
+      "count": 3
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Scikit-Learn\" should be written as \"scikit-learn\" (if referring to the technology)",
+      "count": 2
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "count": 14
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"fastAPI\" should be written as \"FastAPI\" (if referring to the technology)",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"git\" should be written as \"Git\" (if referring to the technology)",
+      "count": 2
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"jupyter\" should be written as \"Jupyter\" (if referring to the technology)",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"keras\" should be written as \"Keras\" (if referring to the technology)",
+      "count": 2
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"kubernetes\" should be written as \"Kubernetes\" (if referring to the technology)",
+      "count": 2
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"matplotlib\" should be written as \"Matplotlib\" (if referring to the technology)",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"pandas\" should be written as \"Pandas\" (if referring to the technology)",
+      "count": 4
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"python\" should be written as \"Python\" (if referring to the technology)",
+      "count": 3
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"pytorch\" should be written as \"PyTorch\" (if referring to the technology)",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"seaborn\" should be written as \"Seaborn\" (if referring to the technology)",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "count": 2
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-github",
+      "message": "The repository should have \"awesome\" as a GitHub topic",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-github",
+      "message": "The repository should have \"awesome-list\" as a GitHub topic",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-heading",
+      "message": "List can only have one heading",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item description must end with proper punctuation",
+      "count": 4
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item description must start with valid casing",
+      "count": 3
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "count": 55
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:double-link",
+      "message": "Duplicate link: https://github.com/logicalclocks/hopsworks",
+      "count": 2
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:double-link",
+      "message": "Duplicate link: https://github.com/openvinotoolkit/openvino",
+      "count": 2
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:double-link",
+      "message": "Duplicate link: https://github.com/tensorflow/cleverhans",
+      "count": 2
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-heading-punctuation",
+      "message": "Unexpected character ? at end of heading, remove it",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-multiple-toplevel-headings",
+      "message": "Unexpected duplicate toplevel heading, exected a single heading with rank 1",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Altair\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Anthropic\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Anyscale\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Apache ECharts\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Azure Machine Learning\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Censius\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Cerebras\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Fiddler\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Gemesys\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Gradient\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Hugging Face\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"InnerEye\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Kaggle\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Kern AI\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Lambda Labs\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Modelplace\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"OctoML\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"OpenAI\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Pinecone\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Prodigy\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"RapidMiner\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Replicate\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Robust Intelligence\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"SambaNova\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Scale\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"SigOpt\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Tecton\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Vectara\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Vertex AI\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"Zilliz\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:no-repeat-item-in-description",
+      "message": "List item description should not start with the item name \"deepsense.ai\"",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 15 (aligned) spaces, add between 15 and 1 space",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 16 (aligned) spaces, add between 16 and 1 space",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 21 (aligned) spaces, add between 21 and 1 space",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 38 (aligned) spaces, add between 38 and 1 space",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 51 (aligned) spaces, add between 51 and 1 space",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 70 (aligned) spaces, add between 70 and 1 space",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 79 (aligned) spaces, add between 79 and 1 space",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 99 (aligned) spaces, add between 99 and 1 space",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space",
+      "count": 6
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 100 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 100 spaces (or add - to pad alignment row cells)",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 11 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 15 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 16 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 17 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 20 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 21 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 24 spaces",
+      "count": 2
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 25 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 27 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 28 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 3 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 31 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 36 spaces",
+      "count": 2
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 39 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 41 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 45 spaces",
+      "count": 2
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 5 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 50 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 52 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 53 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 71 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 71 spaces (or add - to pad alignment row cells)",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 8 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 80 spaces",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 80 spaces (or add - to pad alignment row cells)",
+      "count": 1
+    }
+  ]
+}
