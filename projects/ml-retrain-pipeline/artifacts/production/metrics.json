@@ -1,0 +1,27 @@
+{
+  "run_id": "run-20261229T194547157743Z",
+  "seed": 21,
+  "drift": false,
+  "quality": {
+    "n_rows": 1200,
+    "positive_rate": 0.0775,
+    "start": "2025-01-01 00:00:00",
+    "end": "2025-02-19 23:00:00"
+  },
+  "n_train": 900,
+  "n_test": 300,
+  "candidate_auc": 0.7640370578326783,
+  "production_auc": null,
+  "decision": {
+    "promote": true,
+    "reason": "no production model is registered"
+  },
+  "tasks": [
+    "generate",
+    "validate",
+    "train",
+    "evaluate",
+    "gate",
+    "promote"
+  ]
+}
