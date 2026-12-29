@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import re
+import socket
 import ssl
 import sys
 import threading
@@ -39,8 +40,18 @@ DEFAULT_WORKERS = 4
 DEFAULT_RETRIES = 4
 MAX_BODY_BYTES = 2048
 MAX_RETRY_WAIT = 30
-GITHUB_HOST_MARKERS = ("github.com", "githubusercontent.com")
+CONFIRMED_TRANSPORT_FAILURES = {"dns", "refused"}
 _GITHUB_SEMAPHORE = threading.Semaphore(2)
+DNS_FAILURE_MARKERS = (
+    "name or service not known",
+    "nodename nor servname",
+    "no address associated with hostname",
+    "nodename nor servname provided",
+)
+NXDOMAIN_ERRNOS = {
+    getattr(socket, "EAI_NONAME", -2),
+    getattr(socket, "EAI_NODATA", -5),
+}
 
 
 def extract_urls(text: str) -> list[str]:
@@ -56,8 +67,13 @@ def extract_urls(text: str) -> list[str]:
 
 
 def is_github_url(url: str) -> bool:
-    host = urlparse(url).netloc.lower()
-    return any(marker in host for marker in GITHUB_HOST_MARKERS)
+    host = (urlparse(url).hostname or "").lower().rstrip(".")
+    return (
+        host == "github.com"
+        or host.endswith(".github.com")
+        or host == "githubusercontent.com"
+        or host.endswith(".githubusercontent.com")
+    )
 
 
 def retry_after_seconds(headers) -> float | None:
@@ -80,9 +96,25 @@ def retry_after_seconds(headers) -> float | None:
         return max(0.0, delay)
 
 
+def classify_transport_error(exc: BaseException) -> str:
+    reason = exc.reason if isinstance(exc, urllib.error.URLError) else exc
+    message = str(reason).lower()
+    if isinstance(reason, (TimeoutError, socket.timeout)) or "timed out" in message:
+        return "timeout"
+    if isinstance(reason, ConnectionRefusedError) or "connection refused" in message:
+        return "refused"
+    if isinstance(reason, socket.gaierror):
+        if reason.errno in NXDOMAIN_ERRNOS or any(marker in message for marker in DNS_FAILURE_MARKERS):
+            return "dns"
+        return "other"
+    if any(marker in message for marker in DNS_FAILURE_MARKERS):
+        return "dns"
+    return "other"
+
+
 def request_status(
     url: str, timeout: int, method: str
-) -> tuple[int | None, str | None, float | None]:
+) -> tuple[int | None, str | None, float | None, str | None]:
     req = urllib.request.Request(
         url,
         method=method,
@@ -96,15 +128,15 @@ def request_status(
         with urllib.request.urlopen(req, timeout=timeout, context=context) as response:
             if method == "GET":
                 response.read(MAX_BODY_BYTES)
-            return int(response.status), None, retry_after_seconds(response.headers)
+            return int(response.status), None, retry_after_seconds(response.headers), None
     except urllib.error.HTTPError as exc:
         try:
             exc.read(MAX_BODY_BYTES)
         except Exception:  # noqa: BLE001 — body drain is best-effort
             pass
-        return int(exc.code), str(exc), retry_after_seconds(exc.headers)
+        return int(exc.code), str(exc), retry_after_seconds(exc.headers), None
     except Exception as exc:  # noqa: BLE001 — surface any transport error to the caller
-        return None, str(exc)[:200], None
+        return None, str(exc)[:200], None, classify_transport_error(exc)
 
 
 def _sleep_for_retry(attempt: int, retry_after: float | None) -> None:
@@ -118,23 +150,30 @@ def _sleep_for_retry(attempt: int, retry_after: float | None) -> None:
 def check_url(url: str, timeout: int, retries: int) -> dict:
     last_error = None
     last_status = None
+    last_error_kind = None
     github = is_github_url(url)
     if github:
         _GITHUB_SEMAPHORE.acquire()
     try:
         for attempt in range(retries + 1):
-            status, error, retry_after = request_status(url, timeout, "HEAD")
+            status, error, retry_after, error_kind = request_status(url, timeout, "HEAD")
             # Some hosts mishandle HEAD and return 404/405 while GET succeeds.
             if status in {400, 403, 404, 405, 410} or status is None:
-                get_status, get_error, get_retry_after = request_status(
+                get_status, get_error, get_retry_after, get_error_kind = request_status(
                     url, timeout, "GET"
                 )
                 if get_status is not None:
-                    status, error, retry_after = get_status, get_error, get_retry_after
+                    status, error, retry_after, error_kind = (
+                        get_status,
+                        get_error,
+                        get_retry_after,
+                        get_error_kind,
+                    )
                 elif error is None:
                     error = get_error
                     retry_after = get_retry_after
-            last_status, last_error = status, error
+                    error_kind = get_error_kind
+            last_status, last_error, last_error_kind = status, error, error_kind
             if status is not None and status < 500 and status != 429:
                 break
             if attempt < retries:
@@ -147,7 +186,10 @@ def check_url(url: str, timeout: int, retries: int) -> dict:
     if last_status in FAIL_STATUSES:
         classification = "dead"
     elif last_status is None:
-        classification = "dead" if github else "warn"
+        if github or last_error_kind in CONFIRMED_TRANSPORT_FAILURES:
+            classification = "dead"
+        else:
+            classification = "warn"
     elif last_status == 429 and github:
         classification = "unverified"
     elif last_status in WARN_STATUSES or (last_status is not None and last_status >= 400):

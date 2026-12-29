@@ -9,6 +9,9 @@ on:
     # release on the first day of each month
     - cron: "0 0 1 * *"
 
+permissions:
+  contents: write
+
 jobs:
   converttopdf:
     name: build-release-pdf
@@ -16,8 +19,8 @@ jobs:
     steps:
       - id: today
         run: echo "name=$(date +'%Y-%m-%d')" >> $GITHUB_ENV
-      - uses: actions/checkout@v3
-      - uses: EthicalML/markdown-to-pdf@v1
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+      - uses: EthicalML/markdown-to-pdf@1be26775add5f94fb55d4a2ce36ff7cad23b8dd0 # v1
         with:
           input_path: README.md
           output_dir: pdfs
@@ -25,7 +28,7 @@ jobs:
           image_import: images
           # Default is true, can set to false to only get PDF files
           build_html: false
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@ff15f0306b3f739f7b6fd43fb5d26cd321bd4de5 # v3
         with:
           name: release
           path: pdfs

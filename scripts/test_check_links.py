@@ -3,10 +3,16 @@
 
 from __future__ import annotations
 
+import socket
 import unittest
+import urllib.error
 from unittest.mock import patch
 
 from scripts import check_links
+
+
+def status_result(status, error=None, retry_after=None, error_kind=None):
+    return (status, error, retry_after, error_kind)
 
 
 class ExtractUrlsTest(unittest.TestCase):
@@ -30,12 +36,26 @@ class ExtractUrlsTest(unittest.TestCase):
         self.assertEqual(check_links.extract_urls(text), ["https://example.com"])
 
 
+class GitHubHostTest(unittest.TestCase):
+    def test_matches_real_github_hosts(self) -> None:
+        self.assertTrue(check_links.is_github_url("https://github.com/example/tool"))
+        self.assertTrue(check_links.is_github_url("https://api.github.com/repos/example/tool"))
+        self.assertTrue(
+            check_links.is_github_url("https://raw.githubusercontent.com/example/tool/main/README.md")
+        )
+
+    def test_rejects_lookalike_hosts(self) -> None:
+        self.assertFalse(check_links.is_github_url("https://mygithub.com/example"))
+        self.assertFalse(check_links.is_github_url("https://notgithub.com/example"))
+        self.assertFalse(check_links.is_github_url("https://github.com.evil.example/example"))
+
+
 class ClassificationTest(unittest.TestCase):
     def test_http_400_is_warning_not_dead(self) -> None:
         with patch.object(
             check_links,
             "request_status",
-            return_value=(400, "HTTP Error 400", None),
+            return_value=status_result(400, "HTTP Error 400"),
         ):
             result = check_links.check_url("https://example.com", timeout=1, retries=0)
         self.assertEqual(result["classification"], "warn")
@@ -44,7 +64,7 @@ class ClassificationTest(unittest.TestCase):
         with patch.object(
             check_links,
             "request_status",
-            return_value=(404, "HTTP Error 404", None),
+            return_value=status_result(404, "HTTP Error 404"),
         ):
             result = check_links.check_url("https://example.com/missing", timeout=1, retries=0)
         self.assertEqual(result["classification"], "dead")
@@ -53,7 +73,7 @@ class ClassificationTest(unittest.TestCase):
         with patch.object(
             check_links,
             "request_status",
-            return_value=(429, "HTTP Error 429", 0),
+            return_value=status_result(429, "HTTP Error 429", 0),
         ), patch.object(check_links, "_sleep_for_retry"):
             result = check_links.check_url(
                 "https://github.com/example/tool", timeout=1, retries=1
@@ -64,7 +84,7 @@ class ClassificationTest(unittest.TestCase):
         with patch.object(
             check_links,
             "request_status",
-            return_value=(429, "HTTP Error 429", 0),
+            return_value=status_result(429, "HTTP Error 429", 0),
         ), patch.object(check_links, "_sleep_for_retry"):
             result = check_links.check_url("https://example.com", timeout=1, retries=0)
         self.assertEqual(result["classification"], "warn")
@@ -73,7 +93,7 @@ class ClassificationTest(unittest.TestCase):
         with patch.object(
             check_links,
             "request_status",
-            return_value=(None, "timed out", None),
+            return_value=status_result(None, "timed out", None, "timeout"),
         ):
             result = check_links.check_url(
                 "https://github.com/example/tool", timeout=1, retries=0
@@ -84,15 +104,35 @@ class ClassificationTest(unittest.TestCase):
         with patch.object(
             check_links,
             "request_status",
-            return_value=(None, "timed out", None),
+            return_value=status_result(None, "timed out", None, "timeout"),
         ):
             result = check_links.check_url("https://example.com", timeout=1, retries=0)
         self.assertEqual(result["classification"], "warn")
 
+    def test_non_github_nxdomain_is_dead(self) -> None:
+        with patch.object(
+            check_links,
+            "request_status",
+            return_value=status_result(None, "Name or service not known", None, "dns"),
+        ):
+            result = check_links.check_url(
+                "https://this-host-does-not-exist.invalid", timeout=1, retries=0
+            )
+        self.assertEqual(result["classification"], "dead")
+
+    def test_non_github_connection_refused_is_dead(self) -> None:
+        with patch.object(
+            check_links,
+            "request_status",
+            return_value=status_result(None, "Connection refused", None, "refused"),
+        ):
+            result = check_links.check_url("https://example.com", timeout=1, retries=0)
+        self.assertEqual(result["classification"], "dead")
+
     def test_head_404_falls_back_to_get_success(self) -> None:
         responses = [
-            (404, "HTTP Error 404", None),
-            (200, None, None),
+            status_result(404, "HTTP Error 404"),
+            status_result(200),
         ]
 
         def fake_request(url, timeout, method):
@@ -102,6 +142,20 @@ class ClassificationTest(unittest.TestCase):
             result = check_links.check_url("https://www.kaggle.com", timeout=1, retries=0)
         self.assertEqual(result["classification"], "ok")
         self.assertEqual(result["status"], 200)
+
+
+class TransportErrorTest(unittest.TestCase):
+    def test_classifies_nxdomain(self) -> None:
+        error = urllib.error.URLError(socket.gaierror(socket.EAI_NONAME, "Name or service not known"))
+        self.assertEqual(check_links.classify_transport_error(error), "dns")
+
+    def test_classifies_connection_refused(self) -> None:
+        error = urllib.error.URLError(ConnectionRefusedError("Connection refused"))
+        self.assertEqual(check_links.classify_transport_error(error), "refused")
+
+    def test_classifies_timeout(self) -> None:
+        error = urllib.error.URLError(TimeoutError("timed out"))
+        self.assertEqual(check_links.classify_transport_error(error), "timeout")
 
 
 class RequestStatusTest(unittest.TestCase):
@@ -125,12 +179,13 @@ class RequestStatusTest(unittest.TestCase):
 
         fake = FakeResponse()
         with patch("urllib.request.urlopen", return_value=fake):
-            status, error, retry_after = check_links.request_status(
+            status, error, retry_after, error_kind = check_links.request_status(
                 "https://example.com", timeout=1, method="GET"
             )
         self.assertEqual(status, 200)
         self.assertIsNone(error)
         self.assertIsNone(retry_after)
+        self.assertIsNone(error_kind)
         self.assertEqual(fake.read_sizes, [check_links.MAX_BODY_BYTES])
 
 

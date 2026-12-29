@@ -6,6 +6,8 @@ on:
       - "README.md"
       - "CONTRIBUTING.md"
       - "scripts/**"
+      - "package.json"
+      - "package-lock.json"
       - ".github/workflows/validate.yml"
   push:
     branches:
@@ -14,6 +16,8 @@ on:
       - "README.md"
       - "CONTRIBUTING.md"
       - "scripts/**"
+      - "package.json"
+      - "package-lock.json"
       - ".github/workflows/validate.yml"
   workflow_dispatch: {}
 
@@ -46,9 +50,12 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
+          cache: npm
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
+      - name: Install pinned awesome-lint
+        run: npm ci
       - name: Fail on new awesome-lint findings
         run: python3 -u scripts/check_awesome_lint.py --readme README.md
 

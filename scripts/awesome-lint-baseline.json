@@ -5,564 +5,1281 @@
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"Huggingface\" should be written as \"Hugging Face\" (if referring to the technology)",
+      "snippet": "* [Transformers](https://github.com/huggingface/transformers) ![](https://img.shields.io/github/stars/huggingface/transformers.svg?style=social) - Huggingface's library of state-of-the-art pretrained models for Natural Language Processing (NLP).",
       "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"Postgres\" should be written as \"PostgreSQL\" (if referring to the technology)",
+      "snippet": "* [EdgeDB](https://github.com/edgedb/edgedb) ![](https://img.shields.io/github/stars/edgedb/edgedb.svg?style=social) - NoSQL interface for Postgres that allows for object interaction to data stored.",
       "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"Pytorch\" should be written as \"PyTorch\" (if referring to the technology)",
-      "count": 3
+      "snippet": "* [Determined](https://github.com/determined-ai/determined) ![](https://img.shields.io/github/stars/determined-ai/determined.svg?style=social) - Deep learning training platform with integrated support for distributed training, hyperparameter tuning, and model management (supports Tensorflow and Pytorch).",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Pytorch\" should be written as \"PyTorch\" (if referring to the technology)",
+      "snippet": "* [Lightwood](https://github.com/mindsdb/lightwood) ![](https://img.shields.io/github/stars/mindsdb/lightwood.svg?style=social) - A Pytorch based framework that breaks down machine learning problems into smaller blocks that can be glued together seamlessly with an objective to build predictive models with one line of code.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Pytorch\" should be written as \"PyTorch\" (if referring to the technology)",
+      "snippet": "* [sense2vec](https://github.com/explosion/sense2vec) ![](https://img.shields.io/github/stars/explosion/sense2vec.svg?style=social) - A Pytorch library that allows for training and using sense2vec models, which are models that leverage the same approach than word2vec, but also leverage part-of-speech attributes for each token, which allows it to be \"meaning-aware\".",
+      "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"Scikit-Learn\" should be written as \"scikit-learn\" (if referring to the technology)",
+      "snippet": "* [AutoGluon](https://github.com/awslabs/autogluon) ![](https://img.shields.io/github/stars/awslabs/autogluon.svg?style=social) - Automated feature, model, and hyperparameter selection for tabular, image, and text data on top of popular machine learning libraries (Scikit-Learn, LightGBM, CatBoost, PyTorch, MXNet).",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Scikit-Learn\" should be written as \"scikit-learn\" (if referring to the technology)",
+      "snippet": "* [OpenScoring](https://github.com/openscoring/openscoring) ![](https://img.shields.io/github/stars/openscoring/openscoring.svg?style=social) - REST web service for the true real-time scoring (< 1 ms) of Scikit-Learn, R and Apache Spark models.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [Determined](https://github.com/determined-ai/determined) ![](https://img.shields.io/github/stars/determined-ai/determined.svg?style=social) - Deep learning training platform with integrated support for distributed training, hyperparameter tuning, and model management (supports Tensorflow and Pytorch).",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [ENAS-Tensorflow](https://github.com/MINGUKKANG/ENAS-Tensorflow) ![](https://img.shields.io/github/stars/MINGUKKANG/ENAS-Tensorflow.svg?style=social) - Efficient Neural Architecture search via parameter sharing(ENAS) micro search Tensorflow code for windows user.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [Fairness Indicators](https://github.com/tensorflow/fairness-indicators) ![](https://img.shields.io/github/stars/tensorflow/fairness-indicators.svg?style=social) - The tool supports teams in evaluating, improving, and comparing models for fairness concerns in partnership with the broader Tensorflow toolkit.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [ML Workspace](https://github.com/ml-tooling/ml-workspace) ![](https://img.shields.io/github/stars/ml-tooling/ml-workspace.svg?style=social) - All-in-one web IDE for machine learning and data science. Combines Jupyter, VS Code, Tensorflow, and many other tools/libraries into one Docker image.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [MLeap](https://github.com/combust/mleap) ![](https://img.shields.io/github/stars/combust/mleap.svg?style=social) - Standardisation of pipeline and model serialization for Spark, Tensorflow and sklearn.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [MushroomRL](https://github.com/MushroomRL/mushroom-rl) ![](https://img.shields.io/github/stars/MushroomRL/mushroom-rl.svg?style=social) - MushroomRL is a Python Reinforcement Learning (RL) library whose modularity allows to easily use well-known Python libraries for tensor computation (e.g. PyTorch, Tensorflow) and RL benchmarks (e.g. OpenAI Gym, PyBullet, Deepmind Control Suite).",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [Tensorflow Data Validation (TFDV)](https://github.com/tensorflow/data-validation) ![](https://img.shields.io/github/stars/tensorflow/data-validation.svg?style=social) - Library for exploring and validating machine learning data.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [Tensorflow Extended (TFX)](https://github.com/tensorflow/tfx) ![](https://img.shields.io/github/stars/tensorflow/tfx.svg?style=social) - Production oriented configuration framework for ML based on TensorFlow, incl. monitoring and model version management.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [Tensorflow Lingvo](https://github.com/tensorflow/lingvo) ![](https://img.shields.io/github/stars/tensorflow/lingvo.svg?style=social) - A [framework](https://blog.tensorflow.org/2019/02/lingvo-tensorflow-framework-for-sequence-modeling.html) for building neural networks in Tensorflow, particularly sequence models.",
       "count": 2
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
-      "count": 14
+      "snippet": "* [Tensorflow Privacy](https://github.com/tensorflow/privacy) ![](https://img.shields.io/github/stars/tensorflow/privacy.svg?style=social) - A Python library that includes implementations of TensorFlow optimizers for training machine learning models with differential privacy.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [Tensorflow Serving](https://github.com/tensorflow/serving) ![](https://img.shields.io/github/stars/tensorflow/serving.svg?style=social) - High-performant framework to serve Tensorflow models via grpc protocol able to handle 100k requests per second per core.",
+      "count": 2
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"Tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [Tensorflow Text](https://github.com/tensorflow/text) ![](https://img.shields.io/github/stars/tensorflow/text.svg?style=social) - TensorFlow Text provides a collection of text related classes and ops ready to use with TensorFlow 2.0.",
+      "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"fastAPI\" should be written as \"FastAPI\" (if referring to the technology)",
+      "snippet": "* [Hamilton](https://github.com/dagworks-inc/hamilton) ![](https://img.shields.io/github/stars/dagworks-inc/hamilton.svg?style=social) - Hamilton is a micro-orchestration framework for defining dataflows. Runs anywhere python runs (e.g. jupyter, fastAPI, spark, ray, dask). Brings software engineering best practices without you knowing it. Use it to define feature engineering transforms, end-to-end model pipelines, and LLM workflows. It complements macro-orchestration systems (e.g. kedro, luigi, airflow, dbt, etc.) as it replaces the code within those macro tasks.",
       "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"git\" should be written as \"Git\" (if referring to the technology)",
-      "count": 2
+      "snippet": "* [Data Version Control (DVC)](https://github.com/iterative/dvc) ![](https://img.shields.io/github/stars/iterative/dvc.svg?style=social) - A git fork that allows for version management of models.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"git\" should be written as \"Git\" (if referring to the technology)",
+      "snippet": "* [Dolt](https://github.com/dolthub/dolt) ![](https://img.shields.io/github/stars/dolthub/dolt.svg?style=social) - Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository.",
+      "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"jupyter\" should be written as \"Jupyter\" (if referring to the technology)",
+      "snippet": "* [Hamilton](https://github.com/dagworks-inc/hamilton) ![](https://img.shields.io/github/stars/dagworks-inc/hamilton.svg?style=social) - Hamilton is a micro-orchestration framework for defining dataflows. Runs anywhere python runs (e.g. jupyter, fastAPI, spark, ray, dask). Brings software engineering best practices without you knowing it. Use it to define feature engineering transforms, end-to-end model pipelines, and LLM workflows. It complements macro-orchestration systems (e.g. kedro, luigi, airflow, dbt, etc.) as it replaces the code within those macro tasks.",
       "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"keras\" should be written as \"Keras\" (if referring to the technology)",
-      "count": 2
+      "snippet": "* [keras-vis](https://github.com/raghakot/keras-vis) ![](https://img.shields.io/github/stars/raghakot/keras-vis.svg?style=social) - keras-vis is a high-level toolkit for visualizing and debugging your trained keras neural net models. Currently supported visualizations include: Activation maximization, Saliency maps, Class activation maps.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"keras\" should be written as \"Keras\" (if referring to the technology)",
+      "snippet": "* [torchkeras](https://github.com/lyhue1991/torchkeras?tab=readme-ov-file) ![](https://img.shields.io/github/stars/lyhue1991/torchkeras?tab=readme-ov-file.svg?style=social) The torchkeras library is a simple tool for training neural network in pytorch jusk in a keras style.",
+      "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"kubernetes\" should be written as \"Kubernetes\" (if referring to the technology)",
-      "count": 2
+      "snippet": "* [Polyaxon](https://github.com/polyaxon/polyaxon) ![](https://img.shields.io/github/stars/polyaxon/polyaxon.svg?style=social) - A platform for reproducible and scalable machine learning and deep learning on kubernetes - [(Video)](https://www.youtube.com/watch?v=Iexwrka_hys).",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"kubernetes\" should be written as \"Kubernetes\" (if referring to the technology)",
+      "snippet": "* [Seldon Core](https://github.com/SeldonIO/seldon-core) ![](https://img.shields.io/github/stars/SeldonIO/seldon-core.svg?style=social) - Open source platform for deploying and monitoring machine learning models in kubernetes - [(Video)](https://www.youtube.com/watch?v=pDlapGtecbY).",
+      "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"matplotlib\" should be written as \"Matplotlib\" (if referring to the technology)",
+      "snippet": "* [matplotlib](https://github.com/matplotlib/matplotlib) ![](https://img.shields.io/github/stars/matplotlib/matplotlib.svg?style=social) - A Python 2D plotting library which produces publication-quality figures in a variety of hardcopy formats and interactive environments across platforms.",
       "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"pandas\" should be written as \"Pandas\" (if referring to the technology)",
-      "count": 4
+      "snippet": "* [Evidently](https://github.com/evidentlyai/evidently) ![](https://img.shields.io/github/stars/evidentlyai/evidently.svg?style=social) - Evidently helps analyze machine learning models during development, validation, or production monitoring. The tool generates interactive reports from pandas DataFrame.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"pandas\" should be written as \"Pandas\" (if referring to the technology)",
+      "snippet": "* [Featureform](https://github.com/featureform/featureform) ![](https://img.shields.io/github/stars/featureform/featureform.svg?style=social) - A virtual featurestore. Plug-&-play with your existing infra. Data Scientist approved. Discovery, Governance, Lineage, & Collaboration just a pip install away. Supports pandas, Python, spark, SQL + integrations with major cloud vendors.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"pandas\" should be written as \"Pandas\" (if referring to the technology)",
+      "snippet": "* [Pandas Profiling](https://github.com/pandas-profiling/pandas-profiling) - Creates HTML profiling reports from pandas DataFrame objects. It extends the pandas DataFrame with df.profile_report() for quick data analysis.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"pandas\" should be written as \"Pandas\" (if referring to the technology)",
+      "snippet": "* [themis-ml](https://github.com/cosmicBboy/themis-ml) ![](https://img.shields.io/github/stars/cosmicBboy/themis-ml.svg?style=social) - themis-ml is a Python library built on top of pandas and sklearn that implements fairness-aware machine learning algorithms.",
+      "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"python\" should be written as \"Python\" (if referring to the technology)",
-      "count": 3
+      "snippet": "* [CleverHans](https://github.com/tensorflow/cleverhans) ![](https://img.shields.io/github/stars/tensorflow/cleverhans.svg?style=social) - An adversarial example library for constructing attacks, building defenses, and benchmarking both. A python library to benchmark system's vulnerability to [adversarial examples](http://karpathy.github.io/2015/03/30/breaking-convnets/).",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"python\" should be written as \"Python\" (if referring to the technology)",
+      "snippet": "* [D6tflow](https://github.com/d6t/d6tflow) ![](https://img.shields.io/github/stars/d6t/d6tflow.svg?style=social) - A python library that allows for building complex data science workflows on Python.",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"python\" should be written as \"Python\" (if referring to the technology)",
+      "snippet": "* [Lightly](https://github.com/lightly-ai/lightly) ![](https://img.shields.io/github/stars/lightly-ai/lightly.svg?style=social) - A python framework for self-supervised learning on images. The learned representations can be used to analyze the distribution in unlabeled data and rebalance datasets.",
+      "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"pytorch\" should be written as \"PyTorch\" (if referring to the technology)",
+      "snippet": "* [torchkeras](https://github.com/lyhue1991/torchkeras?tab=readme-ov-file) ![](https://img.shields.io/github/stars/lyhue1991/torchkeras?tab=readme-ov-file.svg?style=social) The torchkeras library is a simple tool for training neural network in pytorch jusk in a keras style.",
       "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"seaborn\" should be written as \"Seaborn\" (if referring to the technology)",
+      "snippet": "* [seaborn](https://github.com/mwaskom/seaborn) ![](https://img.shields.io/github/stars/mwaskom/seaborn.svg?style=social) - Seaborn is a Python visualization library based on matplotlib. It provides a high-level interface for drawing attractive statistical graphics.",
       "count": 1
     },
     {
       "severity": "⚠",
       "rule": "remark-lint:awesome-spell-check",
       "message": "Text \"tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
-      "count": 2
+      "snippet": "* [AutoML-GS](https://github.com/minimaxir/automl-gs) ![](https://img.shields.io/github/stars/blue-yonder/tsfresh.svg?style=social) - Automatic feature and model search with code generation in Python, on top of common data science libraries (tensorflow, sklearn, etc.).",
+      "count": 1
+    },
+    {
+      "severity": "⚠",
+      "rule": "remark-lint:awesome-spell-check",
+      "message": "Text \"tensorflow\" should be written as \"TensorFlow\" (if referring to the technology)",
+      "snippet": "* [tensorflow's Model Analysis](https://github.com/tensorflow/model-analysis) ![](https://img.shields.io/github/stars/tensorflow/model-analysis.svg?style=social) - TensorFlow Model Analysis (TFMA) is a library for evaluating TensorFlow models. It allows users to evaluate their models on large amounts of data in a distributed manner, using the same metrics defined in their trainer.",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:awesome-github",
       "message": "The repository should have \"awesome\" as a GitHub topic",
+      "snippet": "[![Awesome](images/awesome.svg)](https://github.com/sindresorhus/awesome)",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:awesome-github",
       "message": "The repository should have \"awesome-list\" as a GitHub topic",
+      "snippet": "[![Awesome](images/awesome.svg)](https://github.com/sindresorhus/awesome)",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:awesome-heading",
       "message": "List can only have one heading",
+      "snippet": "# Main Content",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:awesome-list-item",
       "message": "List item description must end with proper punctuation",
-      "count": 4
+      "snippet": "* [Cnvrg.io](https://cnvrg.io) - An end-to-end platform to manage, build and automate machine learning",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item description must end with proper punctuation",
+      "snippet": "* [Gradient](https://gradient.ai/) - Gradient offers fine-tuning as training and inference of LLM's as cloud infrastructure",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item description must end with proper punctuation",
+      "snippet": "* [Java PMML API](https://github.com/jpmml) - Java libraries for consuming and producing PMML files containing models from different frameworks, including:",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item description must end with proper punctuation",
+      "snippet": "* [Pinecone](https://www.pinecone.io/) - Pinecone vector database makes it easy to build high-performance vector search applications",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:awesome-list-item",
       "message": "List item description must start with valid casing",
-      "count": 3
+      "snippet": "* [Nicolas Carlini’s Adversarial ML reading list](https://nicholas.carlini.com/writing/2018/adversarial-machine-learning-reading-list.html) - not a library, but a curated list of the most important adversarial papers by one of the leading minds in Adversarial ML, Nicholas Carlini. If you want to discover the 10 papers that matter the most - I would start here.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item description must start with valid casing",
+      "snippet": "* [Robust ML](https://www.robust-ml.org/defenses/) - another robustness resource maintained by some of the leading names in adversarial ML. They specifically focus on defenses, and ones that have published code available next to papers. Practical and useful.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item description must start with valid casing",
+      "snippet": "* [deepsense.ai](https://deepsense.ai/) - deepsense.ai helps companies gain competitive advantage by providing customized AI-powered end-to-end solutions, with the main focus on AI software, team augmentation and AI advisory.",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:awesome-list-item",
       "message": "List item link and description must be separated with a dash",
-      "count": 55
+      "snippet": "* [.NET Interactive](https://github.com/dotnet/interactive) ![](https://img.shields.io/github/stars/dotnet/interactive.svg?style=social) - .NET Interactive takes the power of .NET and embeds it into your interactive experiences.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [AdverTorch](https://github.com/BorealisAI/advertorch) ![](https://img.shields.io/github/stars/BorealisAI/advertorch.svg?style=social) - library for adversarial attacks / defenses specifically for PyTorch.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Adversarial DNN Playground](https://github.com/QData/AdversarialDNN-Playground) ![](https://img.shields.io/github/stars/QData/AdversarialDNN-Playground.svg?style=social) - think [TensorFlow Playground](https://playground.tensorflow.org/), but for Adversarial Examples! A visualization tool designed for learning and teaching - the attack library is limited in size, but it has a nice front-end to it with buttons you can press!",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Alibi Detect](https://github.com/SeldonIO/alibi-detect) ![](https://img.shields.io/github/stars/SeldonIO/alibi-detect.svg?style=social) - alibi-detect is a Python package focused on outlier, adversarial and concept drift detection.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Artificial Adversary](https://github.com/airbnb/artificial-adversary) ![](https://img.shields.io/github/stars/airbnb/artificial-adversary.svg?style=social) AirBnB's library to generate text that reads the same to a human but passes adversarial classifiers.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Beam](https://github.com/apache/beam) ![](https://img.shields.io/github/stars/apache/beam.svg?style=social) Apache Beam is a unified programming model for Batch and Streaming.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [CleverHans](https://github.com/tensorflow/cleverhans) ![](https://img.shields.io/github/stars/tensorflow/cleverhans.svg?style=social) - library for testing adversarial attacks / defenses maintained by some of the most important names in adversarial ML, namely Ian Goodfellow (ex-Google Brain, now Apple) and Nicolas Papernot (Google Brain). Comes with some nice tutorials!",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [CuML](https://github.com/rapidsai/cuml) ![](https://img.shields.io/github/stars/rapidsai/cuml.svg?style=social) - cuML is a suite of libraries that implement machine learning algorithms and mathematical primitives functions that share compatible APIs with other RAPIDS projects.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [DEEPSEC](https://github.com/kleincup/DEEPSEC) ![](https://img.shields.io/github/stars/kleincup/DEEPSEC.svg?style=social) - another systematic tool for attacking and defending deep learning models.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [ELI5](https://github.com/TeamHG-Memex/eli5) ![](https://img.shields.io/github/stars/TeamHG-Memex/eli5.svg?style=social) - \"Explain Like I'm 5\" is a Python package which helps to debug machine learning classifiers and explain their predictions.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Foolbox](https://github.com/bethgelab/foolbox) ![](https://img.shields.io/github/stars/bethgelab/foolbox.svg?style=social) - second biggest adversarial library. Has an even longer list of attacks - but no defenses or evaluation metrics. Geared more towards computer vision. Code easier to understand / modify than ART - also better for exploring blackbox attacks on surrogate models.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Geoplotlib](https://github.com/andrea-cuttone/geoplotlib) ![](https://img.shields.io/github/stars/andrea-cuttone/geoplotlib.svg?style=social) - geoplotlib is a python toolbox for visualizing geographical data and making maps.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [InfluxDB](https://github.com/influxdata/influxdb) ![](https://img.shields.io/github/stars/influxdata/influxdb.svg?style=social) Scalable datastore for metrics, events, and real-time analytics.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Ivory](https://github.com/antony-a1/ivory) ![](https://img.shields.io/github/stars/antony-a1/ivory.svg?style=social) - ivory defines a specification for how to store feature data and provides a set of tools for querying it. It does not provide any tooling for producing feature data in the first place. All ivory commands run as MapReduce jobs so it assumed that feature data is maintained on HDFS.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Lightwood](https://github.com/mindsdb/lightwood) ![](https://img.shields.io/github/stars/mindsdb/lightwood.svg?style=social) - A Pytorch based framework that breaks down machine learning problems into smaller blocks that can be glued together seamlessly with an objective to build predictive models with one line of code.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [ML Metadata](https://github.com/google/ml-metadata) ![](https://img.shields.io/github/stars/google/ml-metadata.svg?style=social) - a library for recording and retrieving metadata associated with ML developer and data scientist workflows.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Marqo](https://github.com/marqo-ai/marqo) ![](https://img.shields.io/github/stars/marqo-ai/marqo.svg?style=social) Marqo is an end-to-end vector search engine.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Milvus](https://github.com/milvus-io/milvus) ![](https://img.shields.io/github/stars/milvus-io/milvus.svg?style=social) Milvus is a cloud-native, open-source vector database built to manage embedding vectors generated by machine learning models and neural networks.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [MindsDB](https://github.com/mindsdb/mindsdb) ![](https://img.shields.io/github/stars/mindsdb/mindsdb.svg?style=social) - MindsDB is an Explainable AutoML framework for developers. With MindsDB you can build, train and use state of the art ML models in as simple as one line of code.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Missingno](https://github.com/ResidentMario/missingno) ![](https://img.shields.io/github/stars/ResidentMario/missingno.svg?style=social) - missingno provides a small toolset of flexible and easy-to-use missing data visualizations and utilities that allows you to get a quick visual summary of the completeness (or lack thereof) of your dataset.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Model Card Toolkit](https://github.com/tensorflow/model-card-toolkit) ![](https://img.shields.io/github/stars/tensorflow/model-card-toolkit.svg?style=social) - streamlines and automates generation of [Model Cards](https://modelcards.withgoogle.com/about).",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [NVTabular](https://github.com/NVIDIA-Merlin/NVTabular) ![](https://img.shields.io/github/stars/NVIDIA-Merlin/NVTabular.svg?style=social) - NVTabular is a feature engineering and preprocessing library for tabular data that is designed to easily manipulate terabyte scale datasets and train deep learning (DL) based recommender systems.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Nos](https://github.com/nebuly-ai/nos) ![](https://img.shields.io/github/stars/nebuly-ai/nos.svg?style=social) - `nos` is an open-source platform to efficiently run AI workloads on Kubernetes, increasing GPU utilization and reducing infrastructure and operational costs.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [NumpyGroupies](https://github.com/ml31415/numpy-groupies) ![](https://img.shields.io/github/stars/ml31415/numpy-groupies.svg?style=social) Optimised tools for group-indexing operations: aggregated sum and more",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Perspective](https://github.com/finos/perspective) ![](https://img.shields.io/github/stars/finos/perspective.svg?style=social) Streaming pivot visualization via WebAssembly.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [PostgresML](https://github.com/postgresml/postgresml) ![](https://img.shields.io/github/stars/postgresml/postgresml.svg?style=social) PostgresML is a machine learning extension for PostgreSQL that enables you to perform training and inference on text and tabular data using SQL queries.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [PyCaret](https://pycaret.org/) ![](https://img.shields.io/github/stars/pycaret/pycaret.svg?style=social)) - low-code library for training and deploying models (scikit-learn, XGBoost, LightGBM, spaCy)",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [RobustBench](https://github.com/RobustBench/robustbench) ![](https://img.shields.io/github/stars/RobustBench/robustbench.svg?style=social) - another robustness resource maintained by some of the leading names in adversarial ML. They specifically focus on defenses, and onesa standardized adversarial robustness benchmark.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Safetensors](https://github.com/huggingface/safetensors) ![](https://img.shields.io/github/stars/huggingface/safetensors.svg?style=social) Simple, safe way to store and distribute tensors.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Superintendent](https://github.com/janfreyberg/superintendent) ![](https://img.shields.io/github/stars/janfreyberg/superintendent.svg?style=social) - superintendent provides an ipywidget-based interactive labelling tool for your data.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [TextFool](https://github.com/bogdan-kulynych/textfool) ![](https://img.shields.io/github/stars/bogdan-kulynych/textfool.svg?style=social) - plausible looking adversarial examples for text generation.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [TimescaleDB](https://github.com/timescale/timescaledb) ![](https://img.shields.io/github/stars/timescale/timescaledb.svg?style=social) An open-source time-series SQL database optimized for fast ingest and complex queries packaged as a PostgreSQL extension - [(Video)](www.youtube.com/watch?v=zbjub8BQPyE).",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Ultralytics](https://ultralytics.com/) Ultralytics simplifies data sourcing, labeling, model training, and deployment services that offer artificial intelligence.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Vaex](https://github.com/vaexio/vaex) ![](https://img.shields.io/github/stars/vaexio/vaex.svg?style=social) Vaex is a high performance Python library for lazy Out-of-Core DataFrames (similar to Pandas), to visualize and explore big tabular datasets. Vaex uses memory mapping, zero memory copy policy and lazy computations for best performance (no memory wasted).",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Vespa](https://github.com/vespa-engine/vespa) ![](https://img.shields.io/github/stars/vespa-engine/vespa.svg?style=social) Vespa is an engine for low-latency computation over large data sets.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [Vowpal Wabbit](https://github.com/VowpalWabbit/vowpal_wabbit) ![](https://img.shields.io/github/stars/VowpalWabbit/vowpal_wabbit.svg?style=social) Vowpal Wabbit is a machine learning system which pushes the frontier of machine learning with techniques such as online, hashing, allreduce, reductions, learning2search, active, and interactive learning.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [captum](https://github.com/pytorch/captum) ![](https://img.shields.io/github/stars/pytorch/captum.svg?style=social) - model interpretability and understanding library for PyTorch developed by Facebook. It contains general purpose implementations of integrated gradients, saliency maps, smoothgrad, vargrad and others for PyTorch models.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [d3rlpy](https://github.com/takuseno/d3rlpy) ![](https://img.shields.io/github/stars/takuseno/d3rlpy.svg?style=social) - d3rlpy is an offline deep reinforcement learning library for practitioners and researchers.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [garage](https://github.com/rlworkgroup/garage) ![](https://img.shields.io/github/stars/rlworkgroup/garage.svg?style=social) - garage is a toolkit for developing and evaluating reinforcement learning algorithms, and an accompanying library of state-of-the-art implementations built using that toolkit.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [h2oGPT](https://github.com/h2oai/h2ogpt) ![](https://img.shields.io/github/stars/h2oai/h2ogpt.svg?style=social) - h2oGPT is an open source generative AI, gives organizations like yours the power to own large language models while preserving your data ownership.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [iGibson](https://github.com/StanfordVL/iGibson) ![](https://img.shields.io/github/stars/StanfordVL/iGibson.svg?style=social) - iGibson is a simulation environment providing fast visual rendering and physics simulation based on Bullet.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [keras-vis](https://github.com/raghakot/keras-vis) ![](https://img.shields.io/github/stars/raghakot/keras-vis.svg?style=social) - keras-vis is a high-level toolkit for visualizing and debugging your trained keras neural net models. Currently supported visualizations include: Activation maximization, Saliency maps, Class activation maps.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [mltrace](https://github.com/loglabs/mltrace) ![](https://img.shields.io/github/stars/loglabs/mltrace.svg?style=social) - a lightweight, open-source Python tool to get \"bolt-on\" observability in ML pipelines.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [modAL](https://github.com/modAL-python/modAL) ![](https://img.shields.io/github/stars/modAL-python/modAL.svg?style=social) - modAL is an active learning framework designed with modularity, flexibility and extensibility in mind.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [pgvector](https://github.com/pgvector/pgvector) ![](https://img.shields.io/github/stars/pgvector/pgvector.svg?style=social) pgvector helps with vector similarity search for Postgres.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [pygal](https://github.com/Kozea/pygal) ![](https://img.shields.io/github/stars/Kozea/pygal.svg?style=social) - pygal is a dynamic SVG charting library written in Python.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [sklearn-deap](https://github.com/rsteca/sklearn-deap) ![](https://img.shields.io/github/stars/rsteca/sklearn-deap.svg?style=social) Use evolutionary algorithms instead of gridsearch in scikit-learn.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [skops](https://github.com/skops-dev/skops) ![](https://img.shields.io/github/stars/skops-dev/skops.svg?style=social) - skops is a Python library helping you share your scikit-learn based models and put them in production.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [skrl](https://github.com/Toni-SM/skrl) ![](https://img.shields.io/github/stars/Toni-SM/skrl.svg?style=social) - skrl is an open-source modular library for Reinforcement Learning written in Python (using PyTorch) and designed with a focus on readability, simplicity, and transparency of algorithm implementation.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [snnTorch](https://github.com/jeshraghian/snntorch) ![](https://img.shields.io/github/stars/jeshraghian/snntorch.svg?style=social) - snnTorch is a deep and online learning library with spiking neural networks.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [themis-ml](https://github.com/cosmicBboy/themis-ml) ![](https://img.shields.io/github/stars/cosmicBboy/themis-ml.svg?style=social) - themis-ml is a Python library built on top of pandas and sklearn that implements fairness-aware machine learning algorithms.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [torchkeras](https://github.com/lyhue1991/torchkeras?tab=readme-ov-file) ![](https://img.shields.io/github/stars/lyhue1991/torchkeras?tab=readme-ov-file.svg?style=social) The torchkeras library is a simple tool for training neural network in pytorch jusk in a keras style.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [trlX](https://github.com/CarperAI/trlx) ![](https://img.shields.io/github/stars/CarperAI/trlx.svg?style=social) - trlX is a distributed training framework designed from the ground up to focus on fine-tuning large language models with reinforcement learning using either a provided reward function or a reward-labeled dataset.",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [vLLM](https://github.com/vllm-project/vllm) ![](https://img.shields.io/github/stars/vllm-project/vllm.svg?style=social) - vLLM is a high-throughput and memory-efficient inference and serving engine for LLMs",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:awesome-list-item",
+      "message": "List item link and description must be separated with a dash",
+      "snippet": "* [yellowbrick](https://github.com/DistrictDataLabs/yellowbrick) ![](https://img.shields.io/github/stars/DistrictDataLabs/yellowbrick.svg?style=social) - yellowbrick is a matplotlib-based model evaluation plots for scikit-learn and other machine learning libraries.",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:double-link",
       "message": "Duplicate link: https://github.com/logicalclocks/hopsworks",
-      "count": 2
+      "snippet": "* [Hopsworks Feature Store](https://github.com/logicalclocks/hopsworks) ![](https://img.shields.io/github/stars/logicalclocks/hopsworks.svg?style=social) - Offline/Online Feature Store for ML [(Video)](https://www.youtube.com/watch?v=N1BjPk1smdg).",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:double-link",
+      "message": "Duplicate link: https://github.com/logicalclocks/hopsworks",
+      "snippet": "* [Hopsworks](https://github.com/logicalclocks/hopsworks) ![](https://img.shields.io/github/stars/logicalclocks/hopsworks.svg?style=social) - Hopsworks is a data-intensive platform for the design and operation of machine learning pipelines that includes a Feature Store - [(Video)](https://www.youtube.com/watch?v=v1DrnY8caVU).",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:double-link",
       "message": "Duplicate link: https://github.com/openvinotoolkit/openvino",
+      "snippet": "* [OpenVINO](https://github.com/openvinotoolkit/openvino) ![](https://img.shields.io/github/stars/openvinotoolkit/openvino_tensorflow.svg?style=social) - OpenVINO is an open-source toolkit for optimizing and deploying AI inference.",
       "count": 2
     },
     {
       "severity": "✖",
       "rule": "remark-lint:double-link",
       "message": "Duplicate link: https://github.com/tensorflow/cleverhans",
-      "count": 2
+      "snippet": "* [CleverHans](https://github.com/tensorflow/cleverhans) ![](https://img.shields.io/github/stars/tensorflow/cleverhans.svg?style=social) - An adversarial example library for constructing attacks, building defenses, and benchmarking both. A python library to benchmark system's vulnerability to [adversarial examples](http://karpathy.github.io/2015/03/30/breaking-convnets/).",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:double-link",
+      "message": "Duplicate link: https://github.com/tensorflow/cleverhans",
+      "snippet": "* [CleverHans](https://github.com/tensorflow/cleverhans) ![](https://img.shields.io/github/stars/tensorflow/cleverhans.svg?style=social) - library for testing adversarial attacks / defenses maintained by some of the most important names in adversarial ML, namely Ian Goodfellow (ex-Google Brain, now Apple) and Nicolas Papernot (Google Brain). Comes with some nice tutorials!",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-heading-punctuation",
       "message": "Unexpected character ? at end of heading, remove it",
+      "snippet": "## Want to receive recurrent updates on this repo and other advancements?",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-multiple-toplevel-headings",
       "message": "Unexpected duplicate toplevel heading, exected a single heading with rank 1",
+      "snippet": "# Main Content",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Altair\"",
+      "snippet": "* [Altair](https://github.com/altair-viz/altair) - Altair is a declarative statistical visualization library for Python.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Anthropic\"",
+      "snippet": "* [Anthropic](https://www.anthropic.com/) - Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Anyscale\"",
+      "snippet": "* [Anyscale](https://www.anyscale.com/) - Anyscale is a unified compute platform that makes it easy to develop, deploy, and manage scalable AI and Python applications using Ray.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Apache ECharts\"",
+      "snippet": "* [Apache ECharts](https://github.com/apache/echarts) - Apache ECharts is a powerful, interactive charting and data visualization library for browser.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Azure Machine Learning\"",
+      "snippet": "* [Azure Machine Learning](https://azure.microsoft.com/en-us/products/machine-learning/) - Azure Machine Learning empowers data scientists and developers to build, deploy, and manage high-quality models faster and with confidence.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Censius\"",
+      "snippet": "* [Censius](https://censius.ai) - Censius is an AI Observability Platform that assists enterprises in continuously monitoring, analyzing, and explaining their production models. It combines monitoring, accountability, and explainability into one Observability Platform.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Cerebras\"",
+      "snippet": "* [Cerebras](https://www.cerebras.net) - Cerebras builds computer systems for complex artificial intelligence deep learning applications.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Fiddler\"",
+      "snippet": "* [Fiddler](https://www.fiddler.ai/) - Fiddler is a model performance management platform that offers model monitoring, observability, explainability & fairness.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Gemesys\"",
+      "snippet": "* [Gemesys](https://gemesys.tech/) - GEMESYS aims to design a chip that emulates the human brain, overcoming computing bottlenecks and shaping a better future for everyone.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Gradient\"",
+      "snippet": "* [Gradient](https://gradient.ai/) - Gradient offers fine-tuning as training and inference of LLM's as cloud infrastructure",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Hugging Face\"",
+      "snippet": "* [Hugging Face](https://huggingface.co/) - Hugging Face is a platform that allows users to share machine learning models and datasets.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"InnerEye\"",
+      "snippet": "* [InnerEye](https://innereye.ai/) - InnerEye combines human intelligence with artificial intelligence. By capitalizing on the merging of human neural processing and deep artificial neural networks, InnerEye allows fast and accurate visual inspection, real-time AI training and validation, and establishes a unique human-machine interface for connected user applications.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Kaggle\"",
+      "snippet": "* [Kaggle](https://www.kaggle.com) - Kaggle offers machine learning and data science competitions as well as offering a public data and cloud-based business platform for data science and AI education.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Kern AI\"",
+      "snippet": "* [Kern AI](https://www.kern.ai/) - Kern AI builds the self-service development environment for NLP training data, used by data scientists to quickly build high-quality, large-scale labeled datasets.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Lambda Labs\"",
+      "snippet": "* [Lambda Labs](https://lambdalabs.com) - Lambda Labs is a company that provides hardware and software solutions for deep learning applications.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Modelplace\"",
+      "snippet": "* [Modelplace](https://modelplace.ai) - Modelplace provides a directory of tested and benchmarked AI models from around the world curated by OpenCV.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"OctoML\"",
+      "snippet": "* [OctoML](https://octoml.ai/) - OctoML makes AI more sustainable through efficient model execution and automation to scale services and reduce engineering burden.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"OpenAI\"",
+      "snippet": "* [OpenAI](https://openai.com/) - OpenAI aims to promote and develop friendly AI in a way that benefits humanity as a whole.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Pinecone\"",
+      "snippet": "* [Pinecone](https://www.pinecone.io/) - Pinecone vector database makes it easy to build high-performance vector search applications",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Prodigy\"",
+      "snippet": "* [Prodigy](https://prodi.gy/) - Prodigy is a scriptable annotation tool so efficient that data scientists can do the annotation themselves, enabling a new level of rapid iteration.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"RapidMiner\"",
+      "snippet": "* [RapidMiner](https://rapidminer.com/) - RapidMiner is the enterprise-ready data science platform that amplifies the collective impact of your people, expertise and data for breakthrough competitive advantage.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Replicate\"",
+      "snippet": "* [Replicate](https://replicate.com) - Replicate lets you run machine learning models with a cloud API, without having to understand the intricacies of machine learning or manage your own infrastructure.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Robust Intelligence\"",
+      "snippet": "* [Robust Intelligence](https://www.robustintelligence.com/) - Robust Intelligence is an end-to-end ML integrity solution that proactively eliminates failure at every stage of the model lifecycle. From pre-deployment vulnerability detection and validation to post-deployment monitoring and protection, Robust Intelligence gives teams the confidence to scale models in production across a variety of use cases and modalities.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"SambaNova\"",
+      "snippet": "* [SambaNova](https://sambanova.ai/) - SambaNova Systems is a company that specializes in generative AI. They offer a full-stack platform that allows users to build powerful AI models, customized with their data, and owned by them.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Scale\"",
+      "snippet": "* [Scale](https://scale.com) - Scale AI turns raw data into high-quality training data by combining machine learning powered pre-labeling and active tooling with varying levels and types of human review.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"SigOpt\"",
+      "snippet": "* [SigOpt](https://sigopt.com/) - SigOpt is a model development platform that makes it easy to track runs, visualize training, and scale hyperparameter optimisation for any type of model built with any library on any infrastructure.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Tecton\"",
+      "snippet": "* [Tecton](https://www.tecton.ai/) - Tecton is an all-in-one system to build, automate, and centralize feature workflows for production ML.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Vectara\"",
+      "snippet": "* [Vectara](https://vectara.com/) - Vectara is a platform focused on conversational experiences. It provides powerful retrieval, summarization and generation functions, as well as an easy-to-use developer interface.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Vertex AI\"",
+      "snippet": "* [Vertex AI](https://cloud.google.com/vertex-ai) - Vertex AI Workbench is the single environment for data scientists to complete all of their ML work, from experimentation, to deployment, to managing and monitoring models. It is a Jupyter-based fully managed, scalable, enterprise-ready compute infrastructure with security controls and user management capabilities.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"Zilliz\"",
+      "snippet": "* [Zilliz](https://zilliz.com/) - Zilliz builds vector database to accelerate development of next generation data fabric.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:no-repeat-item-in-description",
       "message": "List item description should not start with the item name \"deepsense.ai\"",
+      "snippet": "* [deepsense.ai](https://deepsense.ai/) - deepsense.ai helps companies gain competitive advantage by providing customized AI-powered end-to-end solutions, with the main focus on AI software, team augmentation and AI advisory.",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 15 (aligned) spaces, add between 15 and 1 space",
+      "snippet": "| [🔍 Explaining Predictions & Models](#explaining-black-box-models-and-datasets) |[🔏 Privacy Preserving ML](#privacy-preserving-ml) | [📜 Model & Data Versioning](#model-and-data-versioning)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 16 (aligned) spaces, add between 16 and 1 space",
+      "snippet": "| [🏁 Model Training Orchestration](#model-training-orchestration)|[💪 Model Serving & Monitoring](#model-serving-and-monitoring)|[🤖 AutoML](#automl)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 21 (aligned) spaces, add between 21 and 1 space",
+      "snippet": "| [🗺️ Computation Distribution](#computation-load-distribution) | [📥 Model Serialisation](#model-serialisation) | [🧮 Optimized Computation](#optimized-computation)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 38 (aligned) spaces, add between 38 and 1 space",
+      "snippet": "| [🏁 Model Training Orchestration](#model-training-orchestration)|[💪 Model Serving & Monitoring](#model-serving-and-monitoring)|[🤖 AutoML](#automl)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 51 (aligned) spaces, add between 51 and 1 space",
+      "snippet": "| [🏁 Model Training Orchestration](#model-training-orchestration)|[💪 Model Serving & Monitoring](#model-serving-and-monitoring)|[🤖 AutoML](#automl)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 70 (aligned) spaces, add between 70 and 1 space",
+      "snippet": "|-|-|-|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 79 (aligned) spaces, add between 79 and 1 space",
+      "snippet": "|-|-|-|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell content and edge, expected between 1 (unaligned) and 99 (aligned) spaces, add between 99 and 1 space",
+      "snippet": "|-|-|-|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-cell-padding",
       "message": "Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space",
-      "count": 6
+      "snippet": "| [🏁 Model Training Orchestration](#model-training-orchestration)|[💪 Model Serving & Monitoring](#model-serving-and-monitoring)|[🤖 AutoML](#automl)|",
+      "count": 2
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space",
+      "snippet": "| [🔍 Explaining Predictions & Models](#explaining-black-box-models-and-datasets) |[🔏 Privacy Preserving ML](#privacy-preserving-ml) | [📜 Model & Data Versioning](#model-and-data-versioning)|",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-cell-padding",
+      "message": "Unexpected 0 spaces between cell edge and content, expected 1 space, add 1 space",
+      "snippet": "|-|-|-|",
+      "count": 3
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 100 spaces",
+      "snippet": "| | | |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 100 spaces (or add - to pad alignment row cells)",
+      "snippet": "|-|-|-|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 11 spaces",
+      "snippet": "| [🙌 Industry-strength Recommender System](#industry-strength-recsys) | [📈 Industry-strength Benchmarking & Evaluation](#industry-strength-benchmarking-and-evaluation) | [💰 Commercial Platform](#commercial-platform) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 15 spaces",
+      "snippet": "| [🔍 Explaining Predictions & Models](#explaining-black-box-models-and-datasets) |[🔏 Privacy Preserving ML](#privacy-preserving-ml) | [📜 Model & Data Versioning](#model-and-data-versioning)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 16 spaces",
+      "snippet": "| [🏁 Model Training Orchestration](#model-training-orchestration)|[💪 Model Serving & Monitoring](#model-serving-and-monitoring)|[🤖 AutoML](#automl)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 17 spaces",
+      "snippet": "| [🗺️ Computation Distribution](#computation-load-distribution) | [📥 Model Serialisation](#model-serialisation) | [🧮 Optimized Computation](#optimized-computation)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 20 spaces",
+      "snippet": "| [⚔ Adversarial Robustness](#adversarial-robustness) | [💾 Data Storage Optimization](#data-storage-optimisation) | [📓 Data Science Notebook](#data-science-notebook) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 21 spaces",
+      "snippet": "| [🗺️ Computation Distribution](#computation-load-distribution) | [📥 Model Serialisation](#model-serialisation) | [🧮 Optimized Computation](#optimized-computation)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 24 spaces",
-      "count": 2
+      "snippet": "| [🙌 Industry-strength Recommender System](#industry-strength-recsys) | [📈 Industry-strength Benchmarking & Evaluation](#industry-strength-benchmarking-and-evaluation) | [💰 Commercial Platform](#commercial-platform) |",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 24 spaces",
+      "snippet": "| [🧵 Data Pipeline](#data-pipeline) | [🏷️ Data Labelling & Synthesis](#data-labelling-and-synthesis) | [📅 Metadata Management](#metadata-management) |",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 25 spaces",
+      "snippet": "| [💸 Data Stream Processing](#data-stream-processing) | [:red_circle: Outlier & Anomaly Detection](#outlier-and-anomaly-detection) | [🎁 Feature Store](#feature-store) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 27 spaces",
+      "snippet": "| [💸 Data Stream Processing](#data-stream-processing) | [:red_circle: Outlier & Anomaly Detection](#outlier-and-anomaly-detection) | [🎁 Feature Store](#feature-store) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 28 spaces",
+      "snippet": "| [⚔ Adversarial Robustness](#adversarial-robustness) | [💾 Data Storage Optimization](#data-storage-optimisation) | [📓 Data Science Notebook](#data-science-notebook) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 3 spaces",
+      "snippet": "| [🙌 Industry-strength Recommender System](#industry-strength-recsys) | [📈 Industry-strength Benchmarking & Evaluation](#industry-strength-benchmarking-and-evaluation) | [💰 Commercial Platform](#commercial-platform) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 31 spaces",
+      "snippet": "| [🔠 Industry-strength Natural Language Processing](#industry-strength-nlp) | [🍕 Industry-strength Reinforcement Learning](#industry-strength-rl) | [📊 Industry-strength Visualisation](#industry-strength-visualisation) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 36 spaces",
-      "count": 2
+      "snippet": "| [💸 Data Stream Processing](#data-stream-processing) | [:red_circle: Outlier & Anomaly Detection](#outlier-and-anomaly-detection) | [🎁 Feature Store](#feature-store) |",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 36 spaces",
+      "snippet": "| [🧵 Data Pipeline](#data-pipeline) | [🏷️ Data Labelling & Synthesis](#data-labelling-and-synthesis) | [📅 Metadata Management](#metadata-management) |",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 39 spaces",
+      "snippet": "| [🏁 Model Training Orchestration](#model-training-orchestration)|[💪 Model Serving & Monitoring](#model-serving-and-monitoring)|[🤖 AutoML](#automl)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 41 spaces",
+      "snippet": "| [⚔ Adversarial Robustness](#adversarial-robustness) | [💾 Data Storage Optimization](#data-storage-optimisation) | [📓 Data Science Notebook](#data-science-notebook) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 45 spaces",
-      "count": 2
+      "snippet": "| [🔥 Neural Search](#neural-search) | [🔩 Model Optimization, Compilation & Compression](#model-optimization-compilation-and-compression) | [👁️ Industry-strength Computer Vision](#industry-strength-cv) |",
+      "count": 1
+    },
+    {
+      "severity": "✖",
+      "rule": "remark-lint:table-pipe-alignment",
+      "message": "Unexpected unaligned cell, expected aligned pipes, add 45 spaces",
+      "snippet": "| [🧵 Data Pipeline](#data-pipeline) | [🏷️ Data Labelling & Synthesis](#data-labelling-and-synthesis) | [📅 Metadata Management](#metadata-management) |",
+      "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 5 spaces",
+      "snippet": "| [🔠 Industry-strength Natural Language Processing](#industry-strength-nlp) | [🍕 Industry-strength Reinforcement Learning](#industry-strength-rl) | [📊 Industry-strength Visualisation](#industry-strength-visualisation) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 50 spaces",
+      "snippet": "| [🔍 Explaining Predictions & Models](#explaining-black-box-models-and-datasets) |[🔏 Privacy Preserving ML](#privacy-preserving-ml) | [📜 Model & Data Versioning](#model-and-data-versioning)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 52 spaces",
+      "snippet": "| [🏁 Model Training Orchestration](#model-training-orchestration)|[💪 Model Serving & Monitoring](#model-serving-and-monitoring)|[🤖 AutoML](#automl)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 53 spaces",
+      "snippet": "| [🗺️ Computation Distribution](#computation-load-distribution) | [📥 Model Serialisation](#model-serialisation) | [🧮 Optimized Computation](#optimized-computation)|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 71 spaces",
+      "snippet": "| | | |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 71 spaces (or add - to pad alignment row cells)",
+      "snippet": "|-|-|-|",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 8 spaces",
+      "snippet": "| [🔥 Neural Search](#neural-search) | [🔩 Model Optimization, Compilation & Compression](#model-optimization-compilation-and-compression) | [👁️ Industry-strength Computer Vision](#industry-strength-cv) |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 80 spaces",
+      "snippet": "| | | |",
       "count": 1
     },
     {
       "severity": "✖",
       "rule": "remark-lint:table-pipe-alignment",
       "message": "Unexpected unaligned cell, expected aligned pipes, add 80 spaces (or add - to pad alignment row cells)",
+      "snippet": "|-|-|-|",
       "count": 1
     }
   ]

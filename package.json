@@ -1,0 +1,9 @@
+{
+  "name": "awesome-production-machine-learning",
+  "private": true,
+  "description": "Pinned tooling for README validation",
+  "license": "MIT",
+  "devDependencies": {
+    "awesome-lint": "2.3.0"
+  }
+}
