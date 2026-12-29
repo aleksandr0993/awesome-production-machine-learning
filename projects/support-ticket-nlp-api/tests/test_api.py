@@ -41,3 +41,14 @@ def test_classify_rejects_invalid_text(tmp_path: Path, monkeypatch):
     too_long = client.post("/classify", json={"text": "x" * 2001})
     assert empty.status_code == 422
     assert too_long.status_code == 422
+
+
+def test_classify_batch_returns_503_when_model_is_missing(tmp_path: Path, monkeypatch):
+    monkeypatch.setattr(service, "MODEL_PATH", tmp_path / "missing.joblib")
+    monkeypatch.setattr(service, "_BUNDLE", None)
+    client = TestClient(service.app)
+    payload = {"text": "I was charged twice for invoice 4411 and need a refund"}
+    single = client.post("/classify", json=payload)
+    batch = client.post("/classify/batch", json={"tickets": [payload]})
+    assert single.status_code == 503
+    assert batch.status_code == 503

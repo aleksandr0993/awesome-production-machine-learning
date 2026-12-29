@@ -54,3 +54,23 @@ def test_predict_rejects_short_history(tmp_path: Path, monkeypatch):
     client = TestClient(service.app)
     response = client.post("/predict", json=_history_payload(n_days=5))
     assert response.status_code == 422
+
+
+def test_predict_rejects_gapped_history(tmp_path: Path, monkeypatch):
+    train_model(
+        history=generate_demand(n_days=180, seed=7),
+        seed=7,
+        test_days=30,
+        model_dir=tmp_path,
+    )
+    monkeypatch.setattr(service, "MODEL_PATH", tmp_path / "model.joblib")
+    monkeypatch.setattr(service, "_BUNDLE", None)
+    client = TestClient(service.app)
+
+    payload = _history_payload(n_days=30)
+    del payload["history"][20]
+    single = client.post("/predict", json=payload)
+    batch = client.post("/predict/batch", json={"records": [payload]})
+    assert single.status_code == 422
+    assert "consecutive daily" in single.json()["detail"]
+    assert batch.status_code == 422

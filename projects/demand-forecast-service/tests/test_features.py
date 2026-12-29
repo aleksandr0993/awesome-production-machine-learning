@@ -47,3 +47,11 @@ def test_serving_features_require_history():
     history = generate_demand(n_days=10, seed=7)
     with pytest.raises(ValueError, match="at least 14"):
         features_from_history(history, promo=0)
+
+
+def test_gapped_history_is_rejected():
+    history = generate_demand(n_days=30, seed=7).drop(index=20).reset_index(drop=True)
+    with pytest.raises(ValueError, match="consecutive daily"):
+        features_from_history(history, promo=0)
+    with pytest.raises(ValueError, match="consecutive daily"):
+        build_training_frame(history)

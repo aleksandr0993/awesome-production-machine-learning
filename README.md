@@ -44,4 +44,4 @@ GitHub Actions runs the same suite on Python 3.12.
 
 ## Scope
 
-These projects are portfolio demonstrations. They do not use customer data, production traffic, or commercial model serving. Dockerfiles and Compose files are included for local container runs.
+These projects are portfolio demonstrations. They do not use customer data, production traffic, or commercial model serving. The APIs have no authentication and load local joblib artifacts. Dockerfiles and Compose files are included for local container runs.

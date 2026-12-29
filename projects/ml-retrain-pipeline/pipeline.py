@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -52,8 +53,13 @@ def train_candidate(train: pd.DataFrame, seed: int) -> Pipeline:
 
 
 def score_auc(model: Pipeline, test: pd.DataFrame) -> float:
+    if test["stockout"].nunique() < 2:
+        raise ValueError("holdout must contain both stockout classes")
     probabilities = model.predict_proba(test[FEATURE_COLUMNS])[:, 1]
-    return float(roc_auc_score(test["stockout"], probabilities))
+    auc = float(roc_auc_score(test["stockout"], probabilities))
+    if not math.isfinite(auc):
+        raise ValueError("holdout AUC is not finite")
+    return auc
 
 
 def run_pipeline(
@@ -70,6 +76,8 @@ def run_pipeline(
 
     quality = validate_frame(frame)
     train, test = time_split(frame)
+    if train["stockout"].nunique() < 2 or test["stockout"].nunique() < 2:
+        raise ValueError("train and test splits must both contain both stockout classes")
     candidate = train_candidate(train, seed=seed)
     candidate_auc = score_auc(candidate, test)
 

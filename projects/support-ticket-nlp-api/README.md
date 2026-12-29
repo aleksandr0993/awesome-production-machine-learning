@@ -43,4 +43,4 @@ Confusion matrix, rows = true labels, columns = predicted labels in the order bi
 
 ## Limitations
 
-Tickets are synthetic English templates. The API is a local demonstration and is not connected to a helpdesk.
+Tickets are synthetic English templates. The API is a local demonstration and is not connected to a helpdesk. It has no authentication and loads a local joblib artifact.

@@ -13,7 +13,7 @@ flowchart LR
 2. `validate` — schema, missing values, binary labels, unique timestamps
 3. `train` — time-based split and a random forest
 4. `evaluate` — ROC-AUC on the later holdout
-5. `gate` — promote only if candidate AUC is at least 0.70 and, when a production model exists, improves AUC by at least 0.005
+5. `gate` — promote only if candidate AUC is finite and at least 0.70 and, when a production model exists, improves AUC by at least 0.005. A holdout with one class stops the run before promotion.
 6. `promote` — write the production artifact, SQLite metadata, and a JSONL promotion log
 
 ## Reproduce

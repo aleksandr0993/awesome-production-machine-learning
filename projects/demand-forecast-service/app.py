@@ -13,6 +13,8 @@ from pydantic import BaseModel, Field, field_validator
 
 from features import MIN_HISTORY_DAYS, features_from_history
 
+MAX_HISTORY_DAYS = 3650
+
 MODEL_PATH = Path(os.environ.get("MODEL_PATH", "models/model.joblib"))
 
 app = FastAPI(title="Demand Forecast Service", version="1.0.0")
@@ -48,6 +50,8 @@ class PredictRequest(BaseModel):
     def enough_history(cls, value: list[HistoryPoint]) -> list[HistoryPoint]:
         if len(value) < MIN_HISTORY_DAYS:
             raise ValueError(f"history must contain at least {MIN_HISTORY_DAYS} days")
+        if len(value) > MAX_HISTORY_DAYS:
+            raise ValueError(f"history must contain at most {MAX_HISTORY_DAYS} days")
         return value
 
 
@@ -102,4 +106,9 @@ def predict_batch(payload: BatchPredictRequest) -> dict[str, Any]:
         raise HTTPException(status_code=422, detail="records must not be empty")
     if len(payload.records) > 100:
         raise HTTPException(status_code=422, detail="batch size limit is 100")
-    return {"predictions": [_predict_one(record) for record in payload.records]}
+    try:
+        return {"predictions": [_predict_one(record) for record in payload.records]}
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
