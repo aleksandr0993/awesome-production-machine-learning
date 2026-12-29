@@ -29,7 +29,7 @@ jobs:
         with:
           name: release
           path: pdfs
-      - uses: "EthicalML/action-automatic-releases@latest"
+      - uses: EthicalML/action-automatic-releases@d68defdd11f9dcc7f52f35c1b7c236ee7513bcc1 # latest as of 2026-12-30
         with:
           repo_token: ${{ secrets.GITHUB_TOKEN }}
           automatic_release_tag: release-${{ env.name }}
