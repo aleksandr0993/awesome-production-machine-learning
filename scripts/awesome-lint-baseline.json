@@ -299,13 +299,6 @@
       "severity": "✖",
       "rule": "remark-lint:awesome-list-item",
       "message": "List item description must end with proper punctuation",
-      "snippet": "* [Cnvrg.io](https://cnvrg.io) - An end-to-end platform to manage, build and automate machine learning",
-      "count": 1
-    },
-    {
-      "severity": "✖",
-      "rule": "remark-lint:awesome-list-item",
-      "message": "List item description must end with proper punctuation",
       "snippet": "* [Gradient](https://gradient.ai/) - Gradient offers fine-tuning as training and inference of LLM's as cloud infrastructure",
       "count": 1
     },
